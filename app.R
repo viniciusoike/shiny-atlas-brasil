@@ -22,12 +22,13 @@ ekio_theme <- bs_theme(
   warning = "#CF7126",
   danger = "#AF4942",
   "navbar-bg" = "#1E3A5F",
-  "card-bg" = "#FFFFFF",
-  # Tables, pagination and inputs sit on white cards and panels; by default
-  # they take the off-white page background and a gray disabled-button fill
-  "table-bg" = "#FFFFFF",
-  "pagination-disabled-bg" = "#FFFFFF",
-  "input-bg" = "#FFFFFF",
+  # ekioplot basic.card: cards sit one step above the offwhite page
+  "card-bg" = "#FFFFFC",
+  # Tables, pagination and inputs sit on cards and panels; by default they
+  # take the off-white page background and a gray disabled-button fill
+  "table-bg" = "#FFFFFC",
+  "pagination-disabled-bg" = "#FFFFFC",
+  "input-bg" = "#FFFFFC",
   base_font = ekio_font,
   heading_font = ekio_font
 )

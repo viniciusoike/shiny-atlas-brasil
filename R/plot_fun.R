@@ -81,8 +81,8 @@ plot_rank <- function(x) {
         text = paste0("Ranking: ", title),
         font = list(color = ekio$blue_700, size = 18)
       ),
-      paper_bgcolor = ekio$white,
-      plot_bgcolor = ekio$white,
+      paper_bgcolor = ekio$card,
+      plot_bgcolor = ekio$card,
       xaxis = list(
         title = title,
         gridcolor = ekio$gray_200,
@@ -100,7 +100,7 @@ plot_rank <- function(x) {
       legend = list(orientation = "h", x = 0, y = 1.04),
       margin = list(t = 60),
       hoverlabel = list(
-        bgcolor = ekio$white,
+        bgcolor = ekio$card,
         bordercolor = ekio$gray_300,
         font = list(family = ekio_font_family, color = ekio$gray_700)
       ),

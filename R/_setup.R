@@ -34,7 +34,8 @@ ekio <- list(
   gray_400 = "#898E93",
   gray_300 = "#ABAEB3",
   gray_200 = "#CED0D4",
-  white = "#FFFFFF"
+  white = "#FFFFFF",
+  card = "#FFFFFC"
 )
 
 ekio_font_family <- "Host Grotesk, Helvetica Neue, Helvetica, Arial, sans-serif"
