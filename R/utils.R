@@ -3,8 +3,7 @@ clean_geometries <- function(shp) {
   shp <- sf::st_make_valid(shp)
   return(shp)
 }
-# Accumulated consumer price inflation from Aug/2010-Jan/2023
-cpi_adjust00 <- 3.96710740
+# Accumulated consumer price inflation (IPCA) from Aug/2010-Jan/2023
 cpi_adjust10 <- 2.09203170
 # End of period exchange rate (31/01/2023)
 brl_usd <- 5.09
@@ -45,10 +44,10 @@ and Statistics (IBGE), including the Demographic Census and the Continuous Natio
 Sample Survey (PNAD Contínua/PNADC)."
 
 about_data2 <-
-  "The map covers 25 metropolitan regions and 11,674 Human Development Units (UDHs), with
+  "The map covers 25 metropolitan regions and 11,991 Human Development Units (UDHs), with
 Atlas Brasil data for 2000 and 2010. The ranking tab combines these Census years with
 metropolitan-region PNADC estimates from 2012 through 2024. The bundled data and app were
-last updated on July 13, 2026."
+last updated on December 13, 2026."
 
 about_app2 <-
   "The interactive map displays both regions and UDHs (human development units) for the

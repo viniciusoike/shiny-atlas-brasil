@@ -12,6 +12,7 @@ library(sf)
 library(readxl)
 library(readr)
 source(here::here("R/utils.R"))
+source(here::here("data-raw/functions.R"))
 sf::sf_use_s2(FALSE)
 
 # Function to cleanly import the Excel sheets
@@ -86,7 +87,7 @@ id_metro <- id_metro |>
 # Import Atlas Files ------------------------------------------------------
 
 # Find all path files
-fl1 <- list.files(here("data-raw"), pattern = "^dados_", full.names = TRUE)
+fl1 <- list.files(here("data-raw/atlas_data"), pattern = "^dados_", full.names = TRUE)
 fl2 <- map(fl1, list.files, full.names = TRUE)
 files_cities <- map(fl2, list.files, full.names = TRUE)
 
@@ -126,7 +127,7 @@ vl_colnames <- c(
 )
 
 # Import data dictionary from Excel sheet
-dictionary <- read_excel("data-raw/dictionary_atlas.xlsx", sheet = 1)
+dictionary <- read_excel(here("data-raw/dictionary_atlas.xlsx"), sheet = 1)
 # Set levels for categories
 lvls <- c(
   "HDI", "Demographic", "Demographic - Age group",
@@ -164,7 +165,7 @@ shape_udh <- shape_udh |>
   mutate(
     name_muni = if_else(code_muni == 5210000, "Inhumas", name_muni),
     name_muni = if_else(code_muni == 2207793, "Pau D'Arco do Piauí", name_muni),
-    name_metro = if_else(code_muni == 5210000, "RM Salvador", name_metro),
+    name_metro = if_else(code_muni == 5210000, "RM Goiânia", name_metro),
     name_metro = if_else(code_muni == 2207793, "RIDE - Teresina", name_metro),
     # Get code_state as the two first digits in code_muni
     code_state = if_else(is.na(code_state), str_sub(code_muni, 1, 2), code_state),
@@ -287,86 +288,8 @@ clean_udh <- clean_udh %>%
 clean_udh <- clean_udh |>
   mutate(densidade = pop / area)
 
-# Sum population and simplify
-
-# Select population columns, convert to long and sum
-udh_pop <- clean_udh |> 
-  select(code_udh, matches("(^mul)|(^hom)")) |> 
-  pivot_longer(cols = -code_udh, names_to = "age_group", values_to = "pop") |>
-  filter(!str_detect(age_group, "tot")) |> 
-  mutate(
-    sexo = str_extract(age_group, "^.*?(?=\\d)"),
-    ages = str_remove(age_group, sexo)) |> 
-  separate(
-    col = ages,
-    sep = "a",
-    into = c("age_min", "age_max"),
-    convert = TRUE
-  )
-
-udh_pop <- clean_udh |> 
-  select(code_udh, matches("(^mulh)|(^hom)")) |> 
-  pivot_longer(cols = -code_udh, names_to = "age_group", values_to = "pop") |>
-  filter(!str_detect(age_group, "tot"))
-
-# Extract only age group and sum
-udh_total_pop <- udh_pop |> 
-  mutate(age = str_remove_all(age_group, "(homem)|(homens)|(mulher)|(mulh)")) |> 
-  summarise(total_pop = sum(pop, na.rm = TRUE), .by = c("code_udh", "age"))
-
-# Split age column into age_min and age_max
-udh_total_pop <- udh_total_pop |>
-  separate("age", into = c("age_min", "age_max"), sep = "a", convert = TRUE)
-
-# udh_pop <- udh_pop |> 
-#   mutate(
-#     # Extract all characters before the first digit
-#     sex = str_extract(age_group, "(^homem)|(^homens)|(^mulher)|(^mulh)"),
-#     # Remove 
-#     age = str_remove_all(age_group, "(^homem)|(^homens)|(^mulher)|(^mulh)")) |> 
-#   separate("age", into = c("age_min", "age_max"), sep = "a", convert = TRUE) |>
-#   mutate(
-#     sex = case_when(
-#       sex %in% c("homem", "homens") ~ "male",
-#       sex %in% c("mulh", "mulher") ~ "female"
-#       )
-#     ) |> 
-#   select(-age_group)
-
-df_age_group <- udh_total_pop |> 
-  select(age_min, age_max) |> 
-  distinct() |> 
-  arrange(age_min) |> 
-  mutate(
-    age_label = case_when(
-      age_max <= 19 ~ "Young (0-19)",
-      age_min >= 20 & age_max <= 29 ~ "Young Adult (20-29)",
-      age_min >= 30 & age_max <= 39 ~ "Adult (30-39)",
-      age_min >= 40 & age_max <= 49 ~ "Adult (40-49)",
-      age_min >= 50 & age_max <= 59 ~ "Adult (50-59)",
-      age_min >= 60 & age_max <= 69 ~ "Adult (60-69)",
-      age_min >= 70 & age_max <= 79 ~ "Elder (70-79)",
-      age_min >= 80 ~ "Elder (80+)"
-      ),
-    age_group = c(1, 1, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8)
-  )
-
-udh_total_pop <- udh_total_pop |> 
-  left_join(df_age_group, by = c("age_min", "age_max")) |> 
-  summarise(
-    total = sum(total_pop),
-    .by = c("code_udh", "age_label", "age_group")
-    )
-
-tab_udh_pop <- udh_total_pop |> 
-  pivot_wider(
-    id_cols = "code_udh",
-    names_from = "age_group",
-    names_prefix = "pop_",
-    values_from = "total"
-    )
-
-clean_udh <- left_join(clean_udh, tab_udh_pop, by = "code_udh")
+# Population by age group
+clean_udh <- add_population_groups(clean_udh, id = "code_udh")
 
 ### Regions -----------------------------------------------------------------
 
@@ -401,9 +324,12 @@ clean_region <- clean_region |>
 clean_region <- clean_region |> 
   mutate(densidade = pop / area)
 
+# Population by age group
+clean_region <- add_population_groups(clean_region, id = "code_region")
+
 # Import Metro Regions Data -----------------------------------------------
 
-atlas_metro <- read_excel(here("data-raw/dados_bh/base final RM Belo Horizonte/A - Base 20 RMs 2000_2010.xlsx"))
+atlas_metro <- read_excel(here("data-raw/atlas_data/dados_bh/base final RM Belo Horizonte/A - Base 20 RMs 2000_2010.xlsx"))
 
 clean_atlas_metro <- atlas_metro |>
   # Rename variables
@@ -425,27 +351,12 @@ clean_atlas_metro <- atlas_metro |>
 
 # [TEMP] select columns to simplify shape file
 sub <- select(clean_udh, year, code_udh:t_env, all_of(dictionary$variable))
-# Adjust income values for Inflation
-income_variables <- c(
-  "rdpc", "rdpc1", "rdpc2", "rdpc3", "rdpc4", "rdpc5", "rdpc10", "rdpct", "rind",
-  "rmpob", "rpob", "corte1", "corte2", "corte3", "corte4", "corte9", "renocup")
-
-sub <- sub |> 
-  mutate(
-    across(
-      all_of(income_variables),
-      ~ifelse(year == 2000, cpi_adjust00 * .x, cpi_adjust10 * .x)
-      )
-  )
+# Adjust income values for inflation
+sub <- inflate_income(sub)
 
 subdata_region <- clean_region |> 
   select(code_region:t_env, any_of(dictionary$variable)) |> 
-  mutate(
-    across(
-      all_of(income_variables),
-      ~ifelse(year == 2000, cpi_adjust00 * .x, cpi_adjust10 * .x)
-      )
-    )
+  inflate_income()
 
 atlas_brasil <- left_join(select(shape_udh, code_udh), sub, by = "code_udh")
 
@@ -456,9 +367,9 @@ atlas_region <- left_join(
   )
 
 # Last check (geometry)
-atlas_brasil <- sf::st_make_valid(atlas_brasil)
-atlas_region <- sf::st_make_valid(atlas_region)
+atlas_brasil <- keep_polygons(sf::st_make_valid(atlas_brasil))
+atlas_region <- keep_polygons(sf::st_make_valid(atlas_region))
 
-readr::write_rds(atlas_brasil, here::here("data/atlas_brasil.rds"))
-readr::write_rds(atlas_region, here::here("data/atlas_region.rds"))
+readr::write_rds(atlas_brasil, here::here("data/atlas_brasil.rds"), compress = "gz")
+readr::write_rds(atlas_region, here::here("data/atlas_region.rds"), compress = "gz")
 readr::write_csv(dictionary, here::here("data/dictionary.csv"))

@@ -41,6 +41,7 @@ Access the app at: **https://viniciusoike-shiny-atlas-brasil.share.connect.posit
 │   └── utils.R        # Shared utilities
 ├── data/              # Cleaned data (rds + csv)
 ├── data-raw/          # Raw Atlas Brasil files + cleaning scripts
+├── tests/             # Data and app tests: Rscript tests/testthat.R
 ├── styles.css         # Custom CSS
 └── gomap.js           # JavaScript for map interaction
 ```

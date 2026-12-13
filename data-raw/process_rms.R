@@ -3,6 +3,8 @@ library(here)
 library(dplyr)
 library(stringr)
 library(tidyr)
+source(here::here("R/utils.R"))
+source(here::here("data-raw/functions.R"))
 
 #> Import dictionaries
 
@@ -18,12 +20,11 @@ dict_pnad <- read_excel(
 
 #> Add "Work" category variables, available in the RM-level census source
 #> but absent from dict_census/dict_pnad. Excludes renocup (already tracked
-#> under Income) and t_des (entirely NA in this source, unlike the
-#> age-specific unemployment rates). PNAD (2012-2024) has no equivalent
-#> columns, so Work is census-only (2000, 2010).
+#> under Income). PNAD (2012-2024) has no equivalent columns, so Work is
+#> census-only (2000, 2010).
 dict_atlas <- read_excel(here("data-raw/dictionary_atlas.xlsx"), sheet = 1)
 dict_work <- dict_atlas %>%
-  filter(category == "Work", !variable %in% c("renocup", "t_des"))
+  filter(category == "Work", variable != "renocup")
 dict_census <- bind_rows(dict_census, dict_work)
 
 #> Import PNAD data base (2012-2024, "Total B" sheet = totals without race breakdown)
@@ -46,10 +47,11 @@ pnad_dat <- pnad_dat %>%
   select(-agregacao, -codigo) %>%
   mutate(across(idhm:popocup18m, as.numeric))
 
-#> Compute population age-groups (0-15), (15-65), (65+)
+#> Compute population age-groups (0-14), (15-64), (65+)
+#> popt excludes people without income, so the total has to be poptot
 pnad_dat <- pnad_dat %>%
   mutate(
-    pop_young = popt - pop15m,
+    pop_young = poptot - pop15m,
     pop_adult = pop15m - pop65m,
     pop_elder = pop65m
   )
@@ -91,39 +93,24 @@ x2 = x2[order(x2)]
 
 #> Compute population columns
 
-#> Select only columns that start with either mulh (female) and hom (male)
-#> Convert to long format and remove "tot" (totals)
-pop <- census_dat |> 
-  select(code_metro, matches("(^mulh)|(^hom)")) |> 
-  pivot_longer(cols = -code_metro, names_to = "age_group", values_to = "pop") |>
-  filter(!str_detect(age_group, "tot"))
-
-#> Get only the age [0-9]a[0-9] and sum to get total population values for each
-#> age group. Split by a to get age_min and age_max
-pop <- pop %>%
-  mutate(age = str_remove_all(age_group, "(homem)|(homens)|(mulher)|(mulh)")) |> 
-  summarise(total_pop = sum(pop, na.rm = TRUE), .by = c("code_metro", "age")) %>%
-  separate("age", into = c("age_min", "age_max"), sep = "a", convert = TRUE)
-
-#> Classify into broader age groups, sum again, and convert to wide
-pop <- pop %>%
+#> Add up men and women by age and year, and classify into broader age groups
+pop <- sum_population_by_age(census_dat, id = "code_metro") |>
   mutate(
     age_group = case_when(
       age_min < 15 ~ "young",
-      age_min >= 15 & age_min < 65 ~ "adult",
-      age_min >= 65 ~ "elder"
+      age_min < 65 ~ "adult",
+      TRUE ~ "elder"
     )
-  ) %>%
-  summarise(pop = sum(total_pop), .by = c("code_metro", "age_group")) %>%
+  ) |>
+  summarise(pop = sum(pop), .by = c("code_metro", "year", "age_group")) |>
   pivot_wider(
-    id_cols = "code_metro",
     names_from = "age_group",
     names_prefix = "pop_",
     values_from = "pop"
-    )
+  )
 
 #> Join with original Census data
-census_dat <- left_join(census_dat, pop, by = "code_metro")
+census_dat <- left_join(census_dat, pop, by = c("code_metro", "year"))
 
 #> Select only columns in the dictionary
 census_dat <- census_dat %>%
@@ -142,5 +129,9 @@ census_dat <- census_dat %>%
 #> bind_rows (not rbind) since Work columns only exist in census_dat;
 #> pnad_dat rows get NA for those variables
 dat <- bind_rows(census_dat, pnad_dat)
+
+#> Adjust income values for inflation
+dat <- inflate_income(dat)
+
 readr::write_csv(dat, here("data/rmdata.csv"))
 readr::write_csv(bind_rows(dict_pnad, dict_work), here("data/dict_rm.csv"))
