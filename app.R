@@ -172,7 +172,10 @@ ui <- page_navbar(
           choices = c("Metro Region", "Region", "UDH"),
           selected = "Metro Region"
         ),
-        checkboxInput("dwn_checkbox", "Include geometry?", value = FALSE),
+        conditionalPanel(
+          "input.dwn_geo != 'Metro Region'",
+          checkboxInput("dwn_checkbox", "Include geometry?", value = FALSE)
+        ),
         downloadButton(
           "dwn_button",
           "Download",
@@ -379,7 +382,7 @@ server <- function(input, output, session) {
 
   output$desc_plot <- renderUI({
     title <- paste0("<b>", variable_rank(), "</b>:")
-    description <- subset(dict, title_var_en == variable_rank())$desc_var_en
+    description <- subset(dict_rm, title_var_en == variable_rank())$desc_var_en
     htmltools::HTML(paste(title, description))
   })
 
@@ -407,8 +410,9 @@ server <- function(input, output, session) {
     head(sf::st_drop_geometry(data()), 1000)
   })
 
+  # The metro region data has no geometry
   is_geo <- reactive({
-    input$dwn_checkbox
+    input$dwn_checkbox && sel_geo() != "Metro Region"
   })
 
   output$dwn_table <- DT::renderDataTable({
@@ -426,10 +430,10 @@ server <- function(input, output, session) {
       if (is_geo()) paste0(base_name, ".gpkg") else paste0(base_name, ".csv")
     },
     content = function(file) {
-      if (is_geo() && sel_geo() != "Metro Region") {
+      if (is_geo()) {
         sf::st_write(data(), file)
       } else {
-        vroom::vroom_write(sf::st_drop_geometry(data()), file)
+        readr::write_csv(sf::st_drop_geometry(data()), file)
       }
     }
   )
