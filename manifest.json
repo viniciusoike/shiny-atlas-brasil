@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "locale": "en_US",
+  "locale": "C",
   "platform": "4.5.1",
   "metadata": {
     "appmode": "shiny",
@@ -8,11 +8,6 @@
     "primary_html": null,
     "content_category": null,
     "has_parameters": false
-  },
-  "environment": {
-    "r": {
-      "requires": "~=4.5.0"
-    }
   },
   "packages": {
     "DBI": {
@@ -44,7 +39,14 @@
         "Maintainer": "Kirill Müller <kirill@cynkra.com>",
         "Repository": "CRAN",
         "Date/Publication": "2026-02-25 06:31:27 UTC",
-        "Built": "R 4.5.2; ; 2026-02-25 09:45:39 UTC; unix"
+        "Built": "R 4.5.2; ; 2026-02-25 09:45:39 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "DBI",
+        "RemotePkgRef": "DBI",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.3.0"
       }
     },
     "DT": {
@@ -161,9 +163,10 @@
         "Date/Publication": "2025-02-15 00:50:02 UTC",
         "Built": "R 4.5.0; ; 2025-02-15 01:07:20 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "R6",
         "RemoteRef": "R6",
+        "RemotePkgRef": "R6",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "2.6.1"
       }
@@ -186,7 +189,14 @@
         "NeedsCompilation": "no",
         "Repository": "CRAN",
         "Date/Publication": "2022-04-03 19:20:13 UTC",
-        "Built": "R 4.5.0; ; 2025-03-31 21:42:41 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-03-31 21:42:41 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "RColorBrewer",
+        "RemotePkgRef": "RColorBrewer",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.1-3"
       }
     },
     "Rcpp": {
@@ -255,7 +265,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-22 11:00:10 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-22 14:36:04 UTC; unix",
-        "Archs": "S7.so.dSYM"
+        "Archs": "S7.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "S7",
+        "RemotePkgRef": "S7",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.2.2"
       }
     },
     "XML": {
@@ -277,17 +294,10 @@
         "Packaged": "2026-03-19 18:59:15 UTC; aitap",
         "Author": "CRAN Team [ctb] (de facto maintainer in 2013-2026),\n  Duncan Temple Lang [aut] (ORCID:\n    <https://orcid.org/0000-0003-0159-1546>),\n  Tomas Kalibera [ctb],\n  Ivan Krylov [cre]",
         "Maintainer": "Ivan Krylov <ikrylov@disroot.org>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-03-20 06:11:24 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-03-22 20:50:27 UTC; unix",
-        "Archs": "XML.so.dSYM",
-        "RemoteType": "standard",
-        "RemoteRef": "XML",
-        "RemotePkgRef": "XML",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "3.99-0.23"
+        "Encoding": "UTF-8",
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:32:38 UTC; unix"
       }
     },
     "abind": {
@@ -346,9 +356,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-04-01 06:33:14 UTC; unix",
         "Archs": "askpass.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "askpass",
         "RemoteRef": "askpass",
+        "RemotePkgRef": "askpass",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.2.1"
       }
@@ -374,7 +385,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-02-02 06:31:10 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-02-02 07:45:38 UTC; unix",
-        "Archs": "base64enc.so.dSYM"
+        "Archs": "base64enc.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "base64enc",
+        "RemotePkgRef": "base64enc",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.1-6"
       }
     },
     "bit": {
@@ -405,9 +423,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:46:07 UTC; unix",
         "Archs": "bit.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "bit",
         "RemoteRef": "bit",
+        "RemotePkgRef": "bit",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "4.6.0"
       }
@@ -437,10 +456,9 @@
         "Packaged": "2026-05-19 05:37:05 UTC; chiricom",
         "Author": "Michael Chirico [aut, cre],\n  Jens Oehlschlägel [aut],\n  Leonardo Silvestri [ctb],\n  Ofek Shilon [ctb],\n  Christian Ullerich [ctb]",
         "Maintainer": "Michael Chirico <michaelchirico4@gmail.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-05-19 09:40:02 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-05-19 10:28:16 UTC; unix",
-        "Archs": "bit64.so.dSYM"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:32:51 UTC; unix"
       }
     },
     "bslib": {
@@ -471,16 +489,9 @@
         "Packaged": "2026-05-15 15:16:19 UTC; cpsievert",
         "Author": "Carson Sievert [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-4958-2844>),\n  Joe Cheng [aut],\n  Garrick Aden-Buie [aut] (ORCID:\n    <https://orcid.org/0000-0002-7111-0077>),\n  Posit Software, PBC [cph, fnd],\n  Bootstrap contributors [ctb] (Bootstrap library),\n  Twitter, Inc [cph] (Bootstrap library),\n  Javi Aguilar [ctb, cph] (Bootstrap colorpicker library),\n  Thomas Park [ctb, cph] (Bootswatch library),\n  PayPal [ctb, cph] (Bootstrap accessibility plugin)",
         "Maintainer": "Carson Sievert <carson@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-05-16 08:10:07 UTC",
-        "Built": "R 4.5.2; ; 2026-05-16 12:22:33 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "bslib",
-        "RemotePkgRef": "bslib",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.11.0"
+        "Built": "R 4.5.0; ; 2026-09-25 01:40:31 UTC; unix"
       }
     },
     "cachem": {
@@ -510,42 +521,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:43:44 UTC; unix",
         "Archs": "cachem.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "cachem",
         "RemoteRef": "cachem",
+        "RemotePkgRef": "cachem",
         "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "1.1.0"
-      }
-    },
-    "cellranger": {
-      "Source": "CRAN",
-      "Repository": "https://vps.fmvz.usp.br/CRAN",
-      "description": {
-        "Package": "cellranger",
-        "Title": "Translate Spreadsheet Cell Ranges to Rows and Columns",
-        "Version": "1.1.0",
-        "Authors@R": "c(\n    person(\"Jennifer\", \"Bryan\", , \"jenny@stat.ubc.ca\", c(\"cre\", \"aut\")),\n    person(\"Hadley\", \"Wickham\", , \"hadley@rstudio.com\", \"ctb\")\n  )",
-        "Description": "Helper functions to work with spreadsheets and the \"A1:D10\" style\n    of cell range specification.",
-        "Depends": "R (>= 3.0.0)",
-        "License": "MIT + file LICENSE",
-        "LazyData": "true",
-        "URL": "https://github.com/rsheets/cellranger",
-        "BugReports": "https://github.com/rsheets/cellranger/issues",
-        "Suggests": "covr, testthat (>= 1.0.0), knitr, rmarkdown",
-        "RoxygenNote": "5.0.1.9000",
-        "VignetteBuilder": "knitr",
-        "Imports": "rematch, tibble",
-        "NeedsCompilation": "no",
-        "Packaged": "2016-07-26 06:50:00 UTC; jenny",
-        "Author": "Jennifer Bryan [cre, aut],\n  Hadley Wickham [ctb]",
-        "Maintainer": "Jennifer Bryan <jenny@stat.ubc.ca>",
-        "Repository": "CRAN",
-        "Date/Publication": "2016-07-27 03:17:48",
-        "Built": "R 4.5.0; ; 2025-04-01 20:32:15 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "cellranger",
-        "RemoteRef": "cellranger",
-        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.1.0"
       }
@@ -603,9 +582,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-04-01 11:54:09 UTC; unix",
         "Archs": "classInt.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "classInt",
         "RemoteRef": "classInt",
+        "RemotePkgRef": "classInt",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.4-11"
       }
@@ -637,7 +617,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-09 09:50:18 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-15 04:52:40 UTC; unix",
-        "Archs": "cli.so.dSYM"
+        "Archs": "cli.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "cli",
+        "RemotePkgRef": "cli",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "3.6.6"
       }
     },
     "clipr": {
@@ -664,15 +651,9 @@
         "Packaged": "2022-02-19 02:20:21 UTC; mlincoln",
         "Author": "Matthew Lincoln [aut, cre] (<https://orcid.org/0000-0002-4387-3384>),\n  Louis Maddox [ctb],\n  Steve Simpson [ctb],\n  Jennifer Bryan [ctb]",
         "Maintainer": "Matthew Lincoln <matthew.d.lincoln@gmail.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2022-02-22 00:58:45 UTC",
-        "Built": "R 4.5.0; ; 2025-03-31 21:44:12 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "clipr",
-        "RemoteRef": "clipr",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.8.0"
+        "Built": "R 4.5.0; ; 2026-09-24 18:57:29 UTC; unix"
       }
     },
     "colorspace": {
@@ -699,17 +680,9 @@
         "Packaged": "2026-07-10 13:51:25 UTC; zeileis",
         "Author": "Ross Ihaka [aut],\n  Paul Murrell [aut] (ORCID: <https://orcid.org/0000-0002-3224-8858>),\n  Kurt Hornik [aut] (ORCID: <https://orcid.org/0000-0003-4198-9911>),\n  Jason C. Fisher [aut] (ORCID: <https://orcid.org/0000-0001-9032-8912>),\n  Reto Stauffer [aut] (ORCID: <https://orcid.org/0000-0002-3798-5507>),\n  Claus O. Wilke [aut] (ORCID: <https://orcid.org/0000-0002-7470-9261>),\n  Claire D. McWhite [aut] (ORCID:\n    <https://orcid.org/0000-0001-7346-3047>),\n  Achim Zeileis [aut, cre] (ORCID:\n    <https://orcid.org/0000-0003-0918-3766>)",
         "Maintainer": "Achim Zeileis <Achim.Zeileis@R-project.org>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-07-12 07:20:02 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-07-12 10:04:13 UTC; unix",
-        "Archs": "colorspace.so.dSYM",
-        "RemoteType": "standard",
-        "RemoteRef": "colorspace",
-        "RemotePkgRef": "colorspace",
-        "RemoteRepos": "https://vps.fmvz.usp.br/CRAN",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "2.1-3"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:32:33 UTC; unix"
       }
     },
     "cols4all": {
@@ -773,9 +746,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-07-07 15:18:49 UTC; unix",
         "Archs": "commonmark.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "commonmark",
         "RemoteRef": "commonmark",
+        "RemotePkgRef": "commonmark",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "2.0.0"
       }
@@ -806,7 +780,14 @@
         "Maintainer": "Davis Vaughan <davis@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2026-05-06 14:40:12 UTC",
-        "Built": "R 4.5.2; ; 2026-05-06 16:24:00 UTC; unix"
+        "Built": "R 4.5.2; ; 2026-05-06 16:24:00 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "cpp11",
+        "RemotePkgRef": "cpp11",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.5.5"
       }
     },
     "crayon": {
@@ -835,9 +816,10 @@
         "Date/Publication": "2024-06-20 13:00:02 UTC",
         "Built": "R 4.5.0; ; 2025-03-31 21:43:26 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "crayon",
         "RemoteRef": "crayon",
+        "RemotePkgRef": "crayon",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.5.3"
       }
@@ -900,10 +882,9 @@
         "Packaged": "2026-04-21 14:47:54 UTC; jeroen",
         "Author": "Jeroen Ooms [aut, cre] (ORCID: <https://orcid.org/0000-0002-4035-0289>),\n  Hadley Wickham [ctb],\n  Posit Software, PBC [cph]",
         "Maintainer": "Jeroen Ooms <jeroenooms@gmail.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-04-22 09:40:02 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-22 14:37:31 UTC; unix",
-        "Archs": "curl.so.dSYM"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:31:54 UTC; unix"
       }
     },
     "data.table": {
@@ -928,10 +909,9 @@
         "Packaged": "2026-05-05 05:46:53 UTC; a00932230",
         "Author": "Tyson Barrett [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-2137-1391>),\n  Matt Dowle [aut],\n  Arun Srinivasan [aut],\n  Jan Gorecki [aut],\n  Michael Chirico [aut] (ORCID: <https://orcid.org/0000-0003-0787-087X>),\n  Toby Hocking [aut] (ORCID: <https://orcid.org/0000-0002-3146-0865>),\n  Benjamin Schwendinger [aut] (ORCID:\n    <https://orcid.org/0000-0003-3315-8114>),\n  Ivan Krylov [aut] (ORCID: <https://orcid.org/0000-0002-0172-3812>),\n  Pasha Stetsenko [ctb],\n  Tom Short [ctb],\n  Steve Lianoglou [ctb],\n  Eduard Antonyan [ctb],\n  Markus Bonsch [ctb],\n  Hugh Parsonage [ctb],\n  Scott Ritchie [ctb],\n  Kun Ren [ctb],\n  Xianying Tan [ctb],\n  Rick Saporta [ctb],\n  Otto Seiskari [ctb],\n  Xianghui Dong [ctb],\n  Michel Lang [ctb],\n  Watal Iwasaki [ctb],\n  Seth Wenchel [ctb],\n  Karl Broman [ctb],\n  Tobias Schmidt [ctb],\n  David Arenburg [ctb],\n  Ethan Smith [ctb],\n  Francois Cocquemas [ctb],\n  Matthieu Gomez [ctb],\n  Philippe Chataignon [ctb],\n  Nello Blaser [ctb],\n  Dmitry Selivanov [ctb],\n  Andrey Riabushenko [ctb],\n  Cheng Lee [ctb],\n  Declan Groves [ctb],\n  Daniel Possenriede [ctb],\n  Felipe Parages [ctb],\n  Denes Toth [ctb],\n  Mus Yaramaz-David [ctb],\n  Ayappan Perumal [ctb],\n  James Sams [ctb],\n  Martin Morgan [ctb],\n  Michael Quinn [ctb],\n  @javrucebo [ctb] (GitHub user),\n  Marc Halperin [ctb],\n  Roy Storey [ctb],\n  Manish Saraswat [ctb],\n  Morgan Jacob [ctb],\n  Michael Schubmehl [ctb],\n  Davis Vaughan [ctb],\n  Leonardo Silvestri [ctb],\n  Jim Hester [ctb],\n  Anthony Damico [ctb],\n  Sebastian Freundt [ctb],\n  David Simons [ctb],\n  Elliott Sales de Andrade [ctb],\n  Cole Miller [ctb],\n  Jens Peder Meldgaard [ctb],\n  Vaclav Tlapak [ctb],\n  Kevin Ushey [ctb],\n  Dirk Eddelbuettel [ctb],\n  Tony Fischetti [ctb],\n  Ofek Shilon [ctb],\n  Vadim Khotilovich [ctb],\n  Hadley Wickham [ctb],\n  Bennet Becker [ctb],\n  Kyle Haynes [ctb],\n  Boniface Christian Kamgang [ctb],\n  Olivier Delmarcell [ctb],\n  Josh O'Brien [ctb],\n  Dereck de Mezquita [ctb],\n  Michael Czekanski [ctb],\n  Dmitry Shemetov [ctb],\n  Nitish Jha [ctb],\n  Joshua Wu [ctb],\n  Iago Giné-Vázquez [ctb],\n  Anirban Chetia [ctb],\n  Doris Amoakohene [ctb],\n  Angel Feliz [ctb],\n  Michael Young [ctb],\n  Mark Seeto [ctb],\n  Philippe Grosjean [ctb],\n  Vincent Runge [ctb],\n  Christian Wia [ctb],\n  Elise Maigné [ctb],\n  Vincent Rocher [ctb],\n  Vijay Lulla [ctb],\n  Aljaž Sluga [ctb],\n  Bill Evans [ctb],\n  Reino Bruner [ctb],\n  @badasahog [ctb] (GitHub user),\n  Vinit Thakur [ctb],\n  Mukul Kumar [ctb],\n  Ildikó Czeller [ctb],\n  Manmita Das [ctb],\n  Tarun Thammisetty [ctb]",
         "Maintainer": "Tyson Barrett <t.barrett88@gmail.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-05-06 05:10:20 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-05-06 06:39:38 UTC; unix",
-        "Archs": "data_table.so.dSYM"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:32:38 UTC; unix"
       }
     },
     "digest": {
@@ -959,7 +939,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-11-19 13:20:08 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-11-22 19:17:48 UTC; unix",
-        "Archs": "digest.so.dSYM"
+        "Archs": "digest.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "digest",
+        "RemotePkgRef": "digest",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.6.39"
       }
     },
     "dplyr": {
@@ -992,7 +979,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-03 07:30:08 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-03 11:02:49 UTC; unix",
-        "Archs": "dplyr.so.dSYM"
+        "Archs": "dplyr.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "dplyr",
+        "RemotePkgRef": "dplyr",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.2.1"
       }
     },
     "e1071": {
@@ -1015,7 +1009,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-18 13:06:03 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-19 08:55:03 UTC; unix",
-        "Archs": "e1071.so.dSYM"
+        "Archs": "e1071.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "e1071",
+        "RemotePkgRef": "e1071",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.7-17"
       }
     },
     "evaluate": {
@@ -1043,7 +1044,14 @@
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-08-27 16:40:02 UTC",
-        "Built": "R 4.5.0; ; 2025-09-01 01:31:01 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-09-01 01:31:01 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "evaluate",
+        "RemotePkgRef": "evaluate",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.0.5"
       }
     },
     "farver": {
@@ -1072,9 +1080,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:42:31 UTC; unix",
         "Archs": "farver.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "farver",
         "RemoteRef": "farver",
+        "RemotePkgRef": "farver",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "2.1.2"
       }
@@ -1103,9 +1112,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:43:00 UTC; unix",
         "Archs": "fastmap.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "fastmap",
         "RemoteRef": "fastmap",
+        "RemotePkgRef": "fastmap",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.2.0"
       }
@@ -1138,9 +1148,10 @@
         "Date/Publication": "2024-11-16 17:30:02 UTC",
         "Built": "R 4.5.0; ; 2025-04-01 11:50:29 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "fontawesome",
         "RemoteRef": "fontawesome",
+        "RemotePkgRef": "fontawesome",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.5.3"
       }
@@ -1176,7 +1187,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-18 15:10:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-20 23:19:48 UTC; unix",
-        "Archs": "fs.so.dSYM"
+        "Archs": "fs.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "fs",
+        "RemotePkgRef": "fs",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "2.1.0"
       }
     },
     "generics": {
@@ -1206,40 +1224,12 @@
         "Date/Publication": "2025-05-09 23:50:06 UTC",
         "Built": "R 4.5.0; ; 2025-05-10 00:42:34 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "generics",
         "RemoteRef": "generics",
+        "RemotePkgRef": "generics",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.1.4"
-      }
-    },
-    "geobr": {
-      "Source": "CRAN",
-      "Repository": "https://vps.fmvz.usp.br/CRAN",
-      "description": {
-        "Type": "Package",
-        "Package": "geobr",
-        "Title": "Download Official Spatial Data Sets of Brazil",
-        "Version": "1.9.1",
-        "Authors@R": "c(person(given=\"Rafael H. M.\", family=\"Pereira\", email=\"rafa.pereira.br@gmail.com\", role=c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-2125-7465\")),\n            person(given=\"Caio Nogueira\", family=\"Goncalves\", role=c(\"aut\")),\n            person(given=\"Paulo Henrique Fernandes de\", family=\"Araujo\", role=c(\"ctb\")),\n            person(given=\"Guilherme Duarte\", family=\"Carvalho\", role=c(\"ctb\")),\n            person(given=\"Rodrigo Almeida de\", family=\"Arruda\", role=c(\"ctb\")),\n            person(given=\"Igor\", family=\"Nascimento\", role=\"ctb\"), \n            person(given=\"Barbara Santiago Pedreira da \", family=\"Costa\", role=\"ctb\"), \n            person(given=\"Welligtton Silva \", family=\"Cavedo\", role=\"ctb\"),\n            person(given=\"Pedro R.\", family=\"Andrade\", role=\"ctb\"),\n            person(given=\"Alan da\", family=\"Silva\", role=\"ctb\"),\n\t          person(given=\"Carlos Kauê Vieira\", family=\"Braga\", role=\"ctb\"),   \n\t          person(given=\"Carl\", family=\"Schmertmann\", role=\"ctb\"),\n\t          person(given=\"Alessandro\", family=\"Samuel-Rosa\", role=\"ctb\"),\n\t          person(given=\"Daniel\", family=\"Ferreira\", role=\"ctb\"),\n\t          person(given=\"Marcus\", family=\"Saraiva\", role=\"ctb\"),\n            person(given=\"Beatriz\", family=\"Milz\", , role = \"ctb\", comment = c(ORCID = \"0000-0002-3064-4486\")),\n            person(\"Ipea - Institue for Applied Economic Research\", role = c(\"cph\", \"fnd\")))",
-        "URL": "https://ipeagit.github.io/geobr/, https://github.com/ipeaGIT/geobr",
-        "BugReports": "https://github.com/ipeaGIT/geobr/issues",
-        "Description": "Easy access to official spatial data sets of Brazil as 'sf' objects \n             in R. The package includes a wide range of geospatial data available\n             at various geographic scales and for various years with harmonized\n             attributes, projection and fixed topology.",
-        "License": "MIT + file LICENSE",
-        "Encoding": "UTF-8",
-        "LazyData": "TRUE",
-        "Depends": "R (>= 3.5.0)",
-        "Imports": "curl (>= 5.0.0), dplyr (>= 0.8-3), data.table, fs, methods, sf\n(>= 0.9-3), utils",
-        "Suggests": "arrow (>= 15.0.1), censobr (>= 0.3.2), covr, ggplot2 (>=\n3.3.1), knitr, rmarkdown, scales, testthat",
-        "RoxygenNote": "7.3.2",
-        "VignetteBuilder": "knitr",
-        "NeedsCompilation": "no",
-        "Packaged": "2024-09-06 10:28:48 UTC; user",
-        "Author": "Rafael H. M. Pereira [aut, cre]\n    (<https://orcid.org/0000-0003-2125-7465>),\n  Caio Nogueira Goncalves [aut],\n  Paulo Henrique Fernandes de Araujo [ctb],\n  Guilherme Duarte Carvalho [ctb],\n  Rodrigo Almeida de Arruda [ctb],\n  Igor Nascimento [ctb],\n  Barbara Santiago Pedreira da Costa [ctb],\n  Welligtton Silva Cavedo [ctb],\n  Pedro R. Andrade [ctb],\n  Alan da Silva [ctb],\n  Carlos Kauê Vieira Braga [ctb],\n  Carl Schmertmann [ctb],\n  Alessandro Samuel-Rosa [ctb],\n  Daniel Ferreira [ctb],\n  Marcus Saraiva [ctb],\n  Beatriz Milz [ctb] (<https://orcid.org/0000-0002-3064-4486>),\n  Ipea - Institue for Applied Economic Research [cph, fnd]",
-        "Maintainer": "Rafael H. M. Pereira <rafa.pereira.br@gmail.com>",
-        "Repository": "CRAN",
-        "Date/Publication": "2024-09-06 16:10:02 UTC",
-        "Built": "R 4.5.1; ; 2026-07-14 01:10:37 UTC; unix"
       }
     },
     "geojsonsf": {
@@ -1348,7 +1338,14 @@
         "Maintainer": "Thomas Lin Pedersen <thomas.pedersen@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2026-04-22 09:10:03 UTC",
-        "Built": "R 4.5.2; ; 2026-04-22 09:41:08 UTC; unix"
+        "Built": "R 4.5.2; ; 2026-04-22 09:41:08 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "ggplot2",
+        "RemotePkgRef": "ggplot2",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "4.0.3"
       }
     },
     "glue": {
@@ -1380,7 +1377,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-17 05:11:01 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-20 23:19:49 UTC; unix",
-        "Archs": "glue.so.dSYM"
+        "Archs": "glue.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "glue",
+        "RemotePkgRef": "glue",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.8.1"
       }
     },
     "gtable": {
@@ -1412,9 +1416,10 @@
         "Date/Publication": "2024-10-25 13:20:02 UTC",
         "Built": "R 4.5.0; ; 2025-04-01 11:49:51 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "gtable",
         "RemoteRef": "gtable",
+        "RemotePkgRef": "gtable",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.3.6"
       }
@@ -1477,15 +1482,9 @@
         "Packaged": "2024-05-26 19:27:21 UTC; yihui",
         "Author": "Yihui Xie [aut, cre] (<https://orcid.org/0000-0003-0645-5666>),\n  Yixuan Qiu [aut],\n  Christopher Gandrud [ctb],\n  Qiang Li [ctb]",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2024-05-26 20:00:03 UTC",
-        "Built": "R 4.5.0; ; 2025-04-01 06:32:49 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "highr",
-        "RemoteRef": "highr",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.11"
+        "Built": "R 4.5.0; ; 2025-04-06 04:42:22 UTC; unix"
       }
     },
     "hms": {
@@ -1513,7 +1512,14 @@
         "Maintainer": "Kirill Müller <kirill@cynkra.com>",
         "Repository": "CRAN",
         "Date/Publication": "2025-10-17 05:10:11 UTC",
-        "Built": "R 4.5.0; ; 2025-10-17 06:30:49 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-10-17 06:30:49 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "hms",
+        "RemotePkgRef": "hms",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.1.4"
       }
     },
     "htmltools": {
@@ -1545,7 +1551,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-04 11:50:09 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-04 12:12:04 UTC; unix",
-        "Archs": "htmltools.so.dSYM"
+        "Archs": "htmltools.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "htmltools",
+        "RemotePkgRef": "htmltools",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.5.9"
       }
     },
     "htmlwidgets": {
@@ -1573,7 +1586,14 @@
         "Maintainer": "Carson Sievert <carson@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2023-12-06 06:00:06 UTC",
-        "Built": "R 4.5.0; ; 2025-04-01 23:26:28 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-04-01 23:26:28 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "htmlwidgets",
+        "RemotePkgRef": "htmlwidgets",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.6.4"
       }
     },
     "httpuv": {
@@ -1601,16 +1621,9 @@
         "Packaged": "2025-04-15 17:47:41 UTC; cg334",
         "Author": "Joe Cheng [aut],\n  Winston Chang [aut, cre],\n  Posit, PBC fnd [cph],\n  Hector Corrada Bravo [ctb],\n  Jeroen Ooms [ctb],\n  Andrzej Krzemienski [cph] (optional.hpp),\n  libuv project contributors [cph] (libuv library, see src/libuv/AUTHORS\n    file),\n  Joyent, Inc. and other Node contributors [cph] (libuv library, see\n    src/libuv/AUTHORS file; and http-parser library, see\n    src/http-parser/AUTHORS file),\n  Niels Provos [cph] (libuv subcomponent: tree.h),\n  Internet Systems Consortium, Inc. [cph] (libuv subcomponent: inet_pton\n    and inet_ntop, contained in src/libuv/src/inet.c),\n  Alexander Chemeris [cph] (libuv subcomponent: stdint-msvc2008.h (from\n    msinttypes)),\n  Google, Inc. [cph] (libuv subcomponent: pthread-fixes.c),\n  Sony Mobile Communcations AB [cph] (libuv subcomponent:\n    pthread-fixes.c),\n  Berkeley Software Design Inc. [cph] (libuv subcomponent:\n    android-ifaddrs.h, android-ifaddrs.c),\n  Kenneth MacKay [cph] (libuv subcomponent: android-ifaddrs.h,\n    android-ifaddrs.c),\n  Emergya (Cloud4all, FP7/2007-2013, grant agreement no 289016) [cph]\n    (libuv subcomponent: android-ifaddrs.h, android-ifaddrs.c),\n  Steve Reid [aut] (SHA-1 implementation),\n  James Brown [aut] (SHA-1 implementation),\n  Bob Trower [aut] (base64 implementation),\n  Alexander Peslyak [aut] (MD5 implementation),\n  Trantor Standard Systems [cph] (base64 implementation),\n  Igor Sysoev [cph] (http-parser)",
         "Maintainer": "Winston Chang <winston@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-04-16 08:00:06 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-04-16 09:05:24 UTC; unix",
-        "Archs": "httpuv.so.dSYM",
-        "RemoteType": "standard",
-        "RemotePkgRef": "httpuv",
-        "RemoteRef": "httpuv",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "1.6.16"
+        "Built": "R 4.5.0; x86_64-pc-linux-gnu; 2026-03-06 07:19:12 UTC; unix"
       }
     },
     "httr": {
@@ -1636,9 +1649,9 @@
         "Packaged": "2026-02-13 13:25:45 UTC; hadleywickham",
         "Author": "Hadley Wickham [aut, cre],\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-02-13 16:20:15 UTC",
-        "Built": "R 4.5.2; ; 2026-02-13 18:18:17 UTC; unix"
+        "Built": "R 4.5.0; ; 2026-09-25 01:35:38 UTC; unix"
       }
     },
     "isoband": {
@@ -1670,7 +1683,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-07 06:10:07 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-07 07:05:55 UTC; unix",
-        "Archs": "isoband.so.dSYM"
+        "Archs": "isoband.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "isoband",
+        "RemotePkgRef": "isoband",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.3.0"
       }
     },
     "jquerylib": {
@@ -1696,9 +1716,10 @@
         "Date/Publication": "2021-04-26 17:10:02 UTC",
         "Built": "R 4.5.0; ; 2025-04-01 11:50:17 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "jquerylib",
         "RemoteRef": "jquerylib",
+        "RemotePkgRef": "jquerylib",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.1.4"
       }
@@ -1764,7 +1785,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-03-27 06:40:02 UTC",
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-27 07:33:55 UTC; unix",
-        "Archs": "jsonlite.so.dSYM"
+        "Archs": "jsonlite.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "jsonlite",
+        "RemotePkgRef": "jsonlite",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "2.0.0"
       }
     },
     "knitr": {
@@ -1792,9 +1820,9 @@
         "Packaged": "2025-12-19 15:19:25 UTC; yihui",
         "Author": "Yihui Xie [aut, cre] (ORCID: <https://orcid.org/0000-0003-0645-5666>,\n    URL: https://yihui.org),\n  Abhraneel Sarma [ctb],\n  Adam Vogt [ctb],\n  Alastair Andrew [ctb],\n  Alex Zvoleff [ctb],\n  Amar Al-Zubaidi [ctb],\n  Andre Simon [ctb] (the CSS files under inst/themes/ were derived from\n    the Highlight package http://www.andre-simon.de),\n  Aron Atkins [ctb],\n  Aaron Wolen [ctb],\n  Ashley Manton [ctb],\n  Atsushi Yasumoto [ctb] (ORCID: <https://orcid.org/0000-0002-8335-495X>),\n  Ben Baumer [ctb],\n  Brian Diggs [ctb],\n  Brian Zhang [ctb],\n  Bulat Yapparov [ctb],\n  Cassio Pereira [ctb],\n  Christophe Dervieux [ctb],\n  David Hall [ctb],\n  David Hugh-Jones [ctb],\n  David Robinson [ctb],\n  Doug Hemken [ctb],\n  Duncan Murdoch [ctb],\n  Elio Campitelli [ctb],\n  Ellis Hughes [ctb],\n  Emily Riederer [ctb],\n  Fabian Hirschmann [ctb],\n  Fitch Simeon [ctb],\n  Forest Fang [ctb],\n  Frank E Harrell Jr [ctb] (the Sweavel package at inst/misc/Sweavel.sty),\n  Garrick Aden-Buie [ctb],\n  Gregoire Detrez [ctb],\n  Hadley Wickham [ctb],\n  Hao Zhu [ctb],\n  Heewon Jeon [ctb],\n  Henrik Bengtsson [ctb],\n  Hiroaki Yutani [ctb],\n  Ian Lyttle [ctb],\n  Hodges Daniel [ctb],\n  Jacob Bien [ctb],\n  Jake Burkhead [ctb],\n  James Manton [ctb],\n  Jared Lander [ctb],\n  Jason Punyon [ctb],\n  Javier Luraschi [ctb],\n  Jeff Arnold [ctb],\n  Jenny Bryan [ctb],\n  Jeremy Ashkenas [ctb, cph] (the CSS file at\n    inst/misc/docco-classic.css),\n  Jeremy Stephens [ctb],\n  Jim Hester [ctb],\n  Joe Cheng [ctb],\n  Johannes Ranke [ctb],\n  John Honaker [ctb],\n  John Muschelli [ctb],\n  Jonathan Keane [ctb],\n  JJ Allaire [ctb],\n  Johan Toloe [ctb],\n  Jonathan Sidi [ctb],\n  Joseph Larmarange [ctb],\n  Julien Barnier [ctb],\n  Kaiyin Zhong [ctb],\n  Kamil Slowikowski [ctb],\n  Karl Forner [ctb],\n  Kevin K. Smith [ctb],\n  Kirill Mueller [ctb],\n  Kohske Takahashi [ctb],\n  Lorenz Walthert [ctb],\n  Lucas Gallindo [ctb],\n  Marius Hofert [ctb],\n  Martin Modrák [ctb],\n  Michael Chirico [ctb],\n  Michael Friendly [ctb],\n  Michal Bojanowski [ctb],\n  Michel Kuhlmann [ctb],\n  Miller Patrick [ctb],\n  Nacho Caballero [ctb],\n  Nick Salkowski [ctb],\n  Niels Richard Hansen [ctb],\n  Noam Ross [ctb],\n  Obada Mahdi [ctb],\n  Pavel N. Krivitsky [ctb] (ORCID:\n    <https://orcid.org/0000-0002-9101-3362>),\n  Pedro Faria [ctb],\n  Qiang Li [ctb],\n  Ramnath Vaidyanathan [ctb],\n  Richard Cotton [ctb],\n  Robert Krzyzanowski [ctb],\n  Rodrigo Copetti [ctb],\n  Romain Francois [ctb],\n  Ruaridh Williamson [ctb],\n  Sagiru Mati [ctb] (ORCID: <https://orcid.org/0000-0003-1413-3974>),\n  Scott Kostyshak [ctb],\n  Sebastian Meyer [ctb],\n  Sietse Brouwer [ctb],\n  Simon de Bernard [ctb],\n  Sylvain Rousseau [ctb],\n  Taiyun Wei [ctb],\n  Thibaut Assus [ctb],\n  Thibaut Lamadon [ctb],\n  Thomas Leeper [ctb],\n  Tim Mastny [ctb],\n  Tom Torsney-Weir [ctb],\n  Trevor Davis [ctb],\n  Viktoras Veitas [ctb],\n  Weicheng Zhu [ctb],\n  Wush Wu [ctb],\n  Zachary Foster [ctb],\n  Zhian N. Kamvar [ctb] (ORCID: <https://orcid.org/0000-0003-1458-7108>),\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-12-20 14:30:02 UTC",
-        "Built": "R 4.5.2; ; 2025-12-21 22:52:57 UTC; unix"
+        "Built": "R 4.5.0; ; 2026-09-25 01:34:26 UTC; unix"
       }
     },
     "labeling": {
@@ -1818,9 +1846,10 @@
         "Date/Publication": "2023-08-29 22:20:02 UTC",
         "Built": "R 4.5.0; ; 2025-03-31 21:42:34 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "labeling",
         "RemoteRef": "labeling",
+        "RemotePkgRef": "labeling",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.4.3"
       }
@@ -1914,16 +1943,10 @@
         "Packaged": "2019-03-15 14:18:01 UTC; lionel",
         "Author": "Hadley Wickham [aut, cre],\n  RStudio [cph]",
         "Maintainer": "Hadley Wickham <hadley@rstudio.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2019-03-15 17:50:07 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:52:09 UTC; unix",
-        "Archs": "lazyeval.so.dSYM",
-        "RemoteType": "standard",
-        "RemotePkgRef": "lazyeval",
-        "RemoteRef": "lazyeval",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.2.2"
+        "Encoding": "UTF-8",
+        "Built": "R 4.5.0; x86_64-pc-linux-gnu; 2025-06-22 22:52:02 UTC; unix"
       }
     },
     "leafem": {
@@ -2014,16 +2037,9 @@
         "Packaged": "2026-05-15 18:09:35 UTC; thoma",
         "Author": "Thomas Roh [aut, cre],\n  Ricardo Rodrigo Basa [ctb]",
         "Maintainer": "Thomas Roh <thomas.roh@delveds.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-05-16 08:30:02 UTC",
-        "Built": "R 4.5.2; ; 2026-05-16 12:23:47 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "leaflegend",
-        "RemotePkgRef": "leaflegend",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "1.2.8"
+        "Built": "R 4.5.0; ; 2026-06-17 19:20:17 UTC; unix"
       }
     },
     "leaflet": {
@@ -2089,15 +2105,9 @@
         "Packaged": "2023-10-17 12:24:21 UTC; garrick",
         "Author": "Leslie Huang [aut],\n  Barret Schloerke [ctb, cre] (<https://orcid.org/0000-0001-9986-114X>),\n  Leaflet Providers contributors [ctb, cph] (Leaflet Providers plugin),\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Barret Schloerke <barret@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2023-10-17 17:10:02 UTC",
-        "Built": "R 4.5.0; ; 2025-04-01 06:35:30 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "leaflet.providers",
-        "RemoteRef": "leaflet.providers",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "2.0.0"
+        "Built": "R 4.5.0; ; 2025-04-08 03:12:33 UTC; unix"
       }
     },
     "leafsync": {
@@ -2160,7 +2170,14 @@
         "Maintainer": "Lionel Henry <lionel@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2026-01-08 08:00:02 UTC",
-        "Built": "R 4.5.2; ; 2026-01-08 12:03:10 UTC; unix"
+        "Built": "R 4.5.2; ; 2026-01-08 12:03:10 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "lifecycle",
+        "RemotePkgRef": "lifecycle",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.0.5"
       }
     },
     "logger": {
@@ -2190,16 +2207,9 @@
         "Packaged": "2026-05-08 20:57:17 UTC; daroczig",
         "Author": "Gergely Daróczi [aut, cre] (ORCID:\n    <https://orcid.org/0000-0003-3149-8537>),\n  Hadley Wickham [aut] (ORCID: <https://orcid.org/0000-0003-4757-117X>),\n  Jonathan Carroll [ctb] (ORCID: <https://orcid.org/0000-0002-1404-5264>),\n  Spare Cores [fnd],\n  System1 [fnd]",
         "Maintainer": "Gergely Daróczi <daroczig@rapporter.net>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-05-10 05:10:27 UTC",
-        "Built": "R 4.5.2; ; 2026-05-10 08:04:00 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "logger",
-        "RemotePkgRef": "logger",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.4.2"
+        "Built": "R 4.5.0; ; 2026-09-24 21:17:39 UTC; unix"
       }
     },
     "lwgeom": {
@@ -2229,15 +2239,7 @@
         "Maintainer": "Edzer Pebesma <edzer.pebesma@uni-muenster.de>",
         "Repository": "CRAN",
         "Date/Publication": "2026-05-03 12:40:03 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-05-03 13:23:52 UTC; unix",
-        "Archs": "lwgeom.so.dSYM",
-        "RemoteType": "standard",
-        "RemoteRef": "lwgeom",
-        "RemotePkgRef": "lwgeom",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.2-16"
+        "Built": "R 4.5.1; aarch64-apple-darwin20; 2026-12-13 13:07:16 UTC; unix"
       }
     },
     "magrittr": {
@@ -2267,7 +2269,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-04 08:00:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-04 10:13:02 UTC; unix",
-        "Archs": "magrittr.so.dSYM"
+        "Archs": "magrittr.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "magrittr",
+        "RemotePkgRef": "magrittr",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "2.0.5"
       }
     },
     "maptiles": {
@@ -2291,16 +2300,9 @@
         "Packaged": "2025-12-12 16:03:00 UTC; tim",
         "Author": "Timothée Giraud [cre, aut] (ORCID:\n    <https://orcid.org/0000-0002-1932-3323>),\n  Diego Hernangómez [ctb] (ORCID:\n    <https://orcid.org/0000-0001-8457-4658>),\n  Robert J. Hijmans [ctb] (ORCID:\n    <https://orcid.org/0000-0001-5872-2872>),\n  Hugh A. Graham [ctb],\n  Miles McBain [cph] (Slippy map tiles functions, from slippymath\n    package)",
         "Maintainer": "Timothée Giraud <timothee.giraud@cnrs.fr>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-12-12 16:50:02 UTC",
-        "Built": "R 4.5.2; ; 2025-12-12 18:46:32 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "maptiles",
-        "RemotePkgRef": "maptiles",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.11.0"
+        "Built": "R 4.5.0; ; 2026-06-17 19:10:32 UTC; unix"
       }
     },
     "memoise": {
@@ -2327,9 +2329,10 @@
         "Date/Publication": "2021-11-26 16:11:10 UTC",
         "Built": "R 4.5.0; ; 2025-04-01 06:31:57 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "memoise",
         "RemoteRef": "memoise",
+        "RemotePkgRef": "memoise",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "2.0.1"
       }
@@ -2359,9 +2362,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:43:02 UTC; unix",
         "Archs": "mime.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "mime",
         "RemoteRef": "mime",
+        "RemotePkgRef": "mime",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.13"
       }
@@ -2392,14 +2396,7 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-06-09 13:30:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-06-09 16:12:46 UTC; unix",
-        "Archs": "openssl.so.dSYM",
-        "RemoteType": "standard",
-        "RemoteRef": "openssl",
-        "RemotePkgRef": "openssl",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "2.4.2"
+        "Archs": "openssl.so.dSYM"
       }
     },
     "otel": {
@@ -2425,9 +2422,9 @@
         "Packaged": "2025-08-29 12:46:28 UTC; gaborcsardi",
         "Author": "Gábor Csárdi [aut, cre]",
         "Maintainer": "Gábor Csárdi <csardi.gabor@gmail.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-08-29 13:30:07 UTC",
-        "Built": "R 4.5.0; ; 2025-09-01 01:35:46 UTC; unix"
+        "Built": "R 4.5.0; ; 2026-11-04 18:44:55 UTC; unix"
       }
     },
     "pillar": {
@@ -2460,7 +2457,14 @@
         "Maintainer": "Kirill Müller <kirill@cynkra.com>",
         "Repository": "CRAN",
         "Date/Publication": "2025-09-17 11:20:02 UTC",
-        "Built": "R 4.5.0; ; 2025-09-17 13:45:18 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-09-17 13:45:18 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "pillar",
+        "RemotePkgRef": "pillar",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.11.1"
       }
     },
     "pkgconfig": {
@@ -2486,9 +2490,10 @@
         "Date/Publication": "2019-09-22 09:20:02 UTC",
         "Built": "R 4.5.0; ; 2025-03-31 21:41:54 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "pkgconfig",
         "RemoteRef": "pkgconfig",
+        "RemotePkgRef": "pkgconfig",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "2.0.3"
       }
@@ -2516,16 +2521,9 @@
         "Packaged": "2026-01-24 00:53:27 UTC; cpsievert",
         "Author": "Carson Sievert [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-4958-2844>),\n  Chris Parmer [aut],\n  Toby Hocking [aut],\n  Scott Chamberlain [aut],\n  Karthik Ram [aut],\n  Marianne Corvellec [aut] (ORCID:\n    <https://orcid.org/0000-0002-1994-3581>),\n  Pedro Despouy [aut],\n  Salim Brüggemann [ctb] (ORCID: <https://orcid.org/0000-0002-5329-5987>),\n  Plotly Technologies Inc. [cph]",
         "Maintainer": "Carson Sievert <cpsievert1@gmail.com>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-01-24 07:50:02 UTC",
-        "Built": "R 4.5.2; ; 2026-01-24 08:05:52 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "plotly",
-        "RemotePkgRef": "plotly",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "4.12.0"
+        "Built": "R 4.5.0; ; 2026-09-24 22:44:30 UTC; unix"
       }
     },
     "png": {
@@ -2544,16 +2542,10 @@
         "URL": "http://www.rforge.net/png/",
         "NeedsCompilation": "yes",
         "Packaged": "2022-11-29 09:42:31 UTC; rforge",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2022-11-29 11:12:53 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:51:18 UTC; unix",
-        "Archs": "png.so.dSYM",
-        "RemoteType": "standard",
-        "RemotePkgRef": "png",
-        "RemoteRef": "png",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.1-8"
+        "Encoding": "UTF-8",
+        "Built": "R 4.5.0; x86_64-pc-linux-gnu; 2025-04-06 04:41:38 UTC; unix"
       }
     },
     "prettyunits": {
@@ -2580,9 +2572,10 @@
         "Date/Publication": "2023-09-24 21:10:02 UTC",
         "Built": "R 4.5.0; ; 2025-03-31 21:44:35 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "prettyunits",
         "RemoteRef": "prettyunits",
+        "RemotePkgRef": "prettyunits",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.2.0"
       }
@@ -2614,9 +2607,10 @@
         "Date/Publication": "2023-12-06 10:30:02 UTC",
         "Built": "R 4.5.0; ; 2025-04-01 20:30:01 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "progress",
         "RemoteRef": "progress",
+        "RemotePkgRef": "progress",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.2.3"
       }
@@ -2650,7 +2644,14 @@
         "Maintainer": "Barret Schloerke <barret@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-11-01 06:30:02 UTC",
-        "Built": "R 4.5.0; ; 2025-11-01 08:07:07 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-11-01 08:07:07 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "promises",
+        "RemotePkgRef": "promises",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.5.0"
       }
     },
     "proxy": {
@@ -2675,7 +2676,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-29 16:42:24 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-29 19:01:33 UTC; unix",
-        "Archs": "proxy.so.dSYM"
+        "Archs": "proxy.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "proxy",
+        "RemotePkgRef": "proxy",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.4-29"
       }
     },
     "purrr": {
@@ -2709,7 +2717,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-10 17:00:09 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-15 05:01:28 UTC; unix",
-        "Archs": "purrr.so.dSYM"
+        "Archs": "purrr.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "purrr",
+        "RemotePkgRef": "purrr",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.2.2"
       }
     },
     "rapidjsonr": {
@@ -2771,7 +2786,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-01-17 08:40:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-01-17 11:42:54 UTC; unix",
-        "Archs": "rappdirs.so.dSYM"
+        "Archs": "rappdirs.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "rappdirs",
+        "RemotePkgRef": "rappdirs",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.3.4"
       }
     },
     "raster": {
@@ -2801,9 +2823,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-04-01 06:38:49 UTC; unix",
         "Archs": "raster.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "raster",
         "RemoteRef": "raster",
+        "RemotePkgRef": "raster",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "3.6-32"
       }
@@ -2839,100 +2862,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-02-19 18:10:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-02-19 21:33:46 UTC; unix",
-        "Archs": "readr.so.dSYM"
-      }
-    },
-    "readxl": {
-      "Source": "CRAN",
-      "Repository": "https://vps.fmvz.usp.br/CRAN",
-      "description": {
-        "Package": "readxl",
-        "Title": "Read Excel Files",
-        "Version": "1.5.0",
-        "Authors@R": "c(\n    person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = \"aut\",\n           comment = c(ORCID = \"0000-0003-4757-117X\")),\n    person(\"Jennifer\", \"Bryan\", , \"jenny@posit.co\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-6983-2759\")),\n    person(\"Posit, PBC\", role = c(\"cph\", \"fnd\"),\n           comment = \"Copyright holder of all R code and all C/C++ code without explicit copyright attribution\"),\n    person(\"Marcin\", \"Kalicinski\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included RapidXML code\"),\n    person(\"Komarov Valery\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"Christophe Leitienne\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"Bob Colbert\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"David Hoerl\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"Evan Miller\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\")\n  )",
-        "Description": "Import excel files into R. Supports '.xls' via the embedded\n    'libxls' C library <https://github.com/libxls/libxls> and '.xlsx' via\n    the embedded 'RapidXML' C++ library\n    <https://rapidxml.sourceforge.net/>.  Works on Windows, Mac and Linux\n    without external dependencies.",
-        "License": "MIT + file LICENSE",
-        "URL": "https://readxl.tidyverse.org, https://github.com/tidyverse/readxl",
-        "BugReports": "https://github.com/tidyverse/readxl/issues",
-        "Depends": "R (>= 4.1)",
-        "Imports": "cellranger, tibble (>= 2.0.1), utils",
-        "Suggests": "covr, knitr, rmarkdown, testthat (>= 3.1.6), withr",
-        "LinkingTo": "cpp11 (>= 0.5.5), progress",
-        "VignetteBuilder": "knitr",
-        "Config/build/compilation-database": "true",
-        "Config/Needs/website": "tidyverse/tidytemplate, tidyverse",
-        "Config/roxygen2/version": "8.0.0",
-        "Config/testthat/edition": "3",
-        "Encoding": "UTF-8",
-        "Note": "libxls v1.6.3 c199d13",
-        "NeedsCompilation": "yes",
-        "Packaged": "2026-05-16 14:11:44 UTC; jenny",
-        "Author": "Hadley Wickham [aut] (ORCID: <https://orcid.org/0000-0003-4757-117X>),\n  Jennifer Bryan [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-6983-2759>),\n  Posit, PBC [cph, fnd] (Copyright holder of all R code and all C/C++\n    code without explicit copyright attribution),\n  Marcin Kalicinski [ctb, cph] (Author of included RapidXML code),\n  Komarov Valery [ctb, cph] (Author of included libxls code),\n  Christophe Leitienne [ctb, cph] (Author of included libxls code),\n  Bob Colbert [ctb, cph] (Author of included libxls code),\n  David Hoerl [ctb, cph] (Author of included libxls code),\n  Evan Miller [ctb, cph] (Author of included libxls code)",
-        "Maintainer": "Jennifer Bryan <jenny@posit.co>",
-        "Repository": "CRAN",
-        "Date/Publication": "2026-05-16 21:50:23 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-05-17 02:02:18 UTC; unix",
-        "Archs": "readxl.so.dSYM"
-      }
-    },
-    "rematch": {
-      "Source": "CRAN",
-      "Repository": "https://vps.fmvz.usp.br/CRAN",
-      "description": {
-        "Package": "rematch",
-        "Title": "Match Regular Expressions with a Nicer 'API'",
-        "Version": "2.0.0",
-        "Author": "Gabor Csardi",
-        "Maintainer": "Gabor Csardi <csardi.gabor@gmail.com>",
-        "Description": "A small wrapper on 'regexpr' to extract the matches and\n    captured groups from the match of a regular expression to a character\n    vector.",
-        "License": "MIT + file LICENSE",
-        "URL": "https://github.com/gaborcsardi/rematch",
-        "BugReports": "https://github.com/gaborcsardi/rematch/issues",
-        "RoxygenNote": "5.0.1.9000",
-        "Suggests": "covr, testthat",
-        "Encoding": "UTF-8",
-        "NeedsCompilation": "no",
-        "Packaged": "2023-08-30 12:10:51 UTC; gaborcsardi",
-        "Repository": "CRAN",
-        "Date/Publication": "2023-08-30 16:50:02 UTC",
-        "Built": "R 4.5.0; ; 2025-03-31 21:54:34 UTC; unix",
+        "Archs": "readr.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "rematch",
-        "RemoteRef": "rematch",
+        "RemoteRef": "readr",
+        "RemotePkgRef": "readr",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "2.0.0"
-      }
-    },
-    "renv": {
-      "Source": "CRAN",
-      "Repository": "https://vps.fmvz.usp.br/CRAN",
-      "description": {
-        "Package": "renv",
-        "Type": "Package",
-        "Title": "Project Environments",
-        "Version": "1.1.4",
-        "Authors@R": "c(\n    person(\"Kevin\", \"Ushey\", role = c(\"aut\", \"cre\"), email = \"kevin@rstudio.com\",\n           comment = c(ORCID = \"0000-0003-2880-7407\")),\n    person(\"Hadley\", \"Wickham\", role = c(\"aut\"), email = \"hadley@rstudio.com\",\n           comment = c(ORCID = \"0000-0003-4757-117X\")),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"))\n    )",
-        "Description": "A dependency management toolkit for R. Using 'renv', you can create\n    and manage project-local R libraries, save the state of these libraries to\n    a 'lockfile', and later restore your library as required. Together, these\n    tools can help make your projects more isolated, portable, and reproducible.",
-        "License": "MIT + file LICENSE",
-        "URL": "https://rstudio.github.io/renv/, https://github.com/rstudio/renv",
-        "BugReports": "https://github.com/rstudio/renv/issues",
-        "Imports": "utils",
-        "Suggests": "BiocManager, cli, compiler, covr, cpp11, devtools, gitcreds,\njsonlite, jsonvalidate, knitr, miniUI, modules, packrat, pak,\nR6, remotes, reticulate, rmarkdown, rstudioapi, shiny,\ntestthat, uuid, waldo, yaml, webfakes",
-        "Encoding": "UTF-8",
-        "RoxygenNote": "7.3.2",
-        "VignetteBuilder": "knitr",
-        "Config/Needs/website": "tidyverse/tidytemplate",
-        "Config/testthat/edition": "3",
-        "Config/testthat/parallel": "true",
-        "Config/testthat/start-first": "bioconductor,python,install,restore,snapshot,retrieve,remotes",
-        "NeedsCompilation": "no",
-        "Packaged": "2025-03-20 16:43:40 UTC; kevin",
-        "Author": "Kevin Ushey [aut, cre] (<https://orcid.org/0000-0003-2880-7407>),\n  Hadley Wickham [aut] (<https://orcid.org/0000-0003-4757-117X>),\n  Posit Software, PBC [cph, fnd]",
-        "Maintainer": "Kevin Ushey <kevin@rstudio.com>",
-        "Repository": "CRAN",
-        "Date/Publication": "2025-03-20 18:10:01 UTC",
-        "Built": "R 4.5.0; ; 2025-03-31 22:17:26 UTC; unix"
+        "RemoteSha": "2.2.0"
       }
     },
     "rlang": {
@@ -2966,7 +2903,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-07-05 08:40:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-07-05 10:20:23 UTC; unix",
-        "Archs": "rlang.so.dSYM"
+        "Archs": "rlang.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "rlang",
+        "RemotePkgRef": "rlang",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.3.0"
       }
     },
     "rmarkdown": {
@@ -2995,16 +2939,9 @@
         "Packaged": "2026-03-25 18:23:38 UTC; yihui",
         "Author": "JJ Allaire [aut],\n  Yihui Xie [aut, cre] (ORCID: <https://orcid.org/0000-0003-0645-5666>),\n  Christophe Dervieux [aut] (ORCID:\n    <https://orcid.org/0000-0003-4474-2498>),\n  Jonathan McPherson [aut],\n  Javier Luraschi [aut],\n  Kevin Ushey [aut],\n  Aron Atkins [aut],\n  Hadley Wickham [aut],\n  Joe Cheng [aut],\n  Winston Chang [aut],\n  Richard Iannone [aut] (ORCID: <https://orcid.org/0000-0003-3925-190X>),\n  Andrew Dunning [ctb] (ORCID: <https://orcid.org/0000-0003-0464-5036>),\n  Atsushi Yasumoto [ctb, cph] (ORCID:\n    <https://orcid.org/0000-0002-8335-495X>, cph: Number sections Lua\n    filter),\n  Barret Schloerke [ctb],\n  Carson Sievert [ctb] (ORCID: <https://orcid.org/0000-0002-4958-2844>),\n  Devon Ryan [ctb] (ORCID: <https://orcid.org/0000-0002-8549-0971>),\n  Frederik Aust [ctb] (ORCID: <https://orcid.org/0000-0003-4900-788X>),\n  Jeff Allen [ctb],\n  JooYoung Seo [ctb] (ORCID: <https://orcid.org/0000-0002-4064-6012>),\n  Malcolm Barrett [ctb],\n  Rob Hyndman [ctb],\n  Romain Lesur [ctb],\n  Roy Storey [ctb],\n  Ruben Arslan [ctb],\n  Sergio Oller [ctb],\n  Posit Software, PBC [cph, fnd],\n  jQuery UI contributors [ctb, cph] (jQuery UI library; authors listed in\n    inst/rmd/h/jqueryui/AUTHORS.txt),\n  Mark Otto [ctb] (Bootstrap library),\n  Jacob Thornton [ctb] (Bootstrap library),\n  Bootstrap contributors [ctb] (Bootstrap library),\n  Twitter, Inc [cph] (Bootstrap library),\n  Alexander Farkas [ctb, cph] (html5shiv library),\n  Scott Jehl [ctb, cph] (Respond.js library),\n  Ivan Sagalaev [ctb, cph] (highlight.js library),\n  Greg Franko [ctb, cph] (tocify library),\n  John MacFarlane [ctb, cph] (Pandoc templates),\n  Google, Inc. [ctb, cph] (ioslides library),\n  Dave Raggett [ctb] (slidy library),\n  W3C [cph] (slidy library),\n  Dave Gandy [ctb, cph] (Font-Awesome),\n  Ben Sperry [ctb] (Ionicons),\n  Drifty [cph] (Ionicons),\n  Aidan Lister [ctb, cph] (jQuery StickyTabs),\n  Benct Philip Jonsson [ctb, cph] (pagebreak Lua filter),\n  Albert Krewinkel [ctb, cph] (pagebreak Lua filter)",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-03-26 16:30:02 UTC",
-        "Built": "R 4.5.2; ; 2026-03-26 17:17:50 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "rmarkdown",
-        "RemotePkgRef": "rmarkdown",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "2.31"
+        "Built": "R 4.5.0; ; 2026-09-25 01:43:03 UTC; unix"
       }
     },
     "rprojroot": {
@@ -3069,10 +3006,9 @@
         "Packaged": "2026-06-01 09:16:23 UTC; edzer",
         "Author": "Dewey Dunnington [aut] (ORCID: <https://orcid.org/0000-0002-9415-4582>),\n  Edzer Pebesma [aut, cre] (ORCID:\n    <https://orcid.org/0000-0001-8049-7069>),\n  Ege Rubak [aut],\n  Jeroen Ooms [ctb] (configure script),\n  Google, Inc. [cph] (Original s2geometry.io source code)",
         "Maintainer": "Edzer Pebesma <edzer.pebesma@uni-muenster.de>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-06-01 10:30:02 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-06-01 14:42:23 UTC; unix",
-        "Archs": "s2.so.dSYM"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:37:20 UTC; unix"
       }
     },
     "sass": {
@@ -3104,9 +3040,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-04-11 21:17:02 UTC; unix",
         "Archs": "sass.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "sass",
         "RemoteRef": "sass",
+        "RemotePkgRef": "sass",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.4.10"
       }
@@ -3140,9 +3077,10 @@
         "Date/Publication": "2025-04-24 11:00:02 UTC",
         "Built": "R 4.5.0; ; 2025-04-24 11:54:38 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "scales",
         "RemoteRef": "scales",
+        "RemotePkgRef": "scales",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.4.0"
       }
@@ -3208,10 +3146,9 @@
         "Packaged": "2026-05-05 13:13:39 UTC; edzer",
         "Author": "Edzer Pebesma [aut, cre] (ORCID:\n    <https://orcid.org/0000-0001-8049-7069>),\n  Roger Bivand [ctb] (ORCID: <https://orcid.org/0000-0003-2392-6140>),\n  Etienne Racine [ctb],\n  Michael Sumner [ctb],\n  Ian Cook [ctb],\n  Tim Keitt [ctb],\n  Robin Lovelace [ctb],\n  Hadley Wickham [ctb],\n  Jeroen Ooms [ctb] (ORCID: <https://orcid.org/0000-0002-4035-0289>),\n  Kirill Müller [ctb],\n  Thomas Lin Pedersen [ctb],\n  Dan Baston [ctb],\n  Dewey Dunnington [ctb] (ORCID: <https://orcid.org/0000-0002-9415-4582>),\n  Alexandre Courtiol [ctb] (ORCID:\n    <https://orcid.org/0000-0003-0637-2959>)",
         "Maintainer": "Edzer Pebesma <edzer.pebesma@uni-muenster.de>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-05-06 11:10:02 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-05-06 11:34:09 UTC; unix",
-        "Archs": "sf.so.dSYM"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:44:18 UTC; unix"
       }
     },
     "sfheaders": {
@@ -3276,42 +3213,9 @@
         "Packaged": "2025-07-03 01:15:18 UTC; cpsievert",
         "Author": "Winston Chang [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-1576-2126>),\n  Joe Cheng [aut],\n  JJ Allaire [aut],\n  Carson Sievert [aut] (ORCID: <https://orcid.org/0000-0002-4958-2844>),\n  Barret Schloerke [aut] (ORCID: <https://orcid.org/0000-0001-9986-114X>),\n  Yihui Xie [aut],\n  Jeff Allen [aut],\n  Jonathan McPherson [aut],\n  Alan Dipert [aut],\n  Barbara Borges [aut],\n  Posit Software, PBC [cph, fnd],\n  jQuery Foundation [cph] (jQuery library and jQuery UI library),\n  jQuery contributors [ctb, cph] (jQuery library; authors listed in\n    inst/www/shared/jquery-AUTHORS.txt),\n  jQuery UI contributors [ctb, cph] (jQuery UI library; authors listed in\n    inst/www/shared/jqueryui/AUTHORS.txt),\n  Mark Otto [ctb] (Bootstrap library),\n  Jacob Thornton [ctb] (Bootstrap library),\n  Bootstrap contributors [ctb] (Bootstrap library),\n  Twitter, Inc [cph] (Bootstrap library),\n  Prem Nawaz Khan [ctb] (Bootstrap accessibility plugin),\n  Victor Tsaran [ctb] (Bootstrap accessibility plugin),\n  Dennis Lembree [ctb] (Bootstrap accessibility plugin),\n  Srinivasu Chakravarthula [ctb] (Bootstrap accessibility plugin),\n  Cathy O'Connor [ctb] (Bootstrap accessibility plugin),\n  PayPal, Inc [cph] (Bootstrap accessibility plugin),\n  Stefan Petre [ctb, cph] (Bootstrap-datepicker library),\n  Andrew Rowls [ctb, cph] (Bootstrap-datepicker library),\n  Brian Reavis [ctb, cph] (selectize.js library),\n  Salmen Bejaoui [ctb, cph] (selectize-plugin-a11y library),\n  Denis Ineshin [ctb, cph] (ion.rangeSlider library),\n  Sami Samhuri [ctb, cph] (Javascript strftime library),\n  SpryMedia Limited [ctb, cph] (DataTables library),\n  John Fraser [ctb, cph] (showdown.js library),\n  John Gruber [ctb, cph] (showdown.js library),\n  Ivan Sagalaev [ctb, cph] (highlight.js library),\n  R Core Team [ctb, cph] (tar implementation from R)",
         "Maintainer": "Winston Chang <winston@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-07-03 06:20:02 UTC",
-        "Built": "R 4.5.0; ; 2025-07-04 07:50:00 UTC; unix"
-      }
-    },
-    "shinycssloaders": {
-      "Source": "CRAN",
-      "Repository": "https://vps.fmvz.usp.br/CRAN",
-      "description": {
-        "Package": "shinycssloaders",
-        "Title": "Add Loading Animations to a 'shiny' Output While It's\nRecalculating",
-        "Version": "1.1.0",
-        "Authors@R": "c(\n    person(\"Dean\",\"Attali\",email=\"daattali@gmail.com\",role=c(\"aut\",\"cre\"),\n        comment = c(\"Maintainer/developer of shinycssloaders since 2019\", ORCID=\"0000-0002-5645-3493\")),\n    person(\"Andras\",\"Sali\",email=\"andras.sali@alphacruncher.hu\",role=c(\"aut\"),comment=\"Original creator of shinycssloaders package\"),\n    person(\"Luke\",\"Hass\",role=c(\"ctb\",\"cph\"),comment=\"Author of included CSS loader code\")\n    )",
-        "Description": "When a 'Shiny' output (such as a plot, table, map, etc.) is recalculating, it remains \n    visible but gets greyed out. Using 'shinycssloaders', you can add a loading animation (\"spinner\")\n    to outputs instead. By wrapping a 'Shiny' output in 'withSpinner()', a spinner will automatically\n    appear while the output is recalculating. You can also manually show and hide the spinner, or add\n    a full-page spinner to cover the entire page.\n    See the demo online at <https://daattali.com/shiny/shinycssloaders-demo/>.",
-        "License": "MIT + file LICENSE",
-        "URL": "https://github.com/daattali/shinycssloaders,\nhttps://daattali.com/shiny/shinycssloaders-demo/",
-        "BugReports": "https://github.com/daattali/shinycssloaders/issues",
-        "Depends": "R (>= 3.1)",
-        "Imports": "digest, glue, grDevices, htmltools (>= 0.3.5), shiny",
-        "Suggests": "knitr, shinydisconnect, shinyjs",
-        "RoxygenNote": "7.2.3",
-        "Encoding": "UTF-8",
-        "NeedsCompilation": "no",
-        "Packaged": "2024-07-30 18:52:48 UTC; Dean",
-        "Author": "Dean Attali [aut, cre] (Maintainer/developer of shinycssloaders since\n    2019, <https://orcid.org/0000-0002-5645-3493>),\n  Andras Sali [aut] (Original creator of shinycssloaders package),\n  Luke Hass [ctb, cph] (Author of included CSS loader code)",
-        "Maintainer": "Dean Attali <daattali@gmail.com>",
-        "Repository": "CRAN",
-        "Date/Publication": "2024-07-30 22:30:02 UTC",
-        "Built": "R 4.5.0; ; 2025-04-01 20:36:16 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "shinycssloaders",
-        "RemotePkgRef": "shinycssloaders",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "1.1.0"
+        "Built": "R 4.5.0; ; 2025-07-04 04:45:28 UTC; unix"
       }
     },
     "sourcetools": {
@@ -3333,16 +3237,9 @@
         "Encoding": "UTF-8",
         "NeedsCompilation": "yes",
         "Packaged": "2023-01-31 18:03:04 UTC; kevin",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2023-02-01 10:10:02 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:43:26 UTC; unix",
-        "Archs": "sourcetools.so.dSYM",
-        "RemoteType": "standard",
-        "RemotePkgRef": "sourcetools",
-        "RemoteRef": "sourcetools",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.1.7-1"
+        "Built": "R 4.5.0; x86_64-pc-linux-gnu; 2025-04-06 04:41:58 UTC; unix"
       }
     },
     "sp": {
@@ -3366,16 +3263,10 @@
         "Packaged": "2025-01-30 11:06:55 UTC; edzer",
         "Author": "Edzer Pebesma [aut, cre],\n  Roger Bivand [aut],\n  Barry Rowlingson [ctb],\n  Virgilio Gomez-Rubio [ctb],\n  Robert Hijmans [ctb],\n  Michael Sumner [ctb],\n  Don MacQueen [ctb],\n  Jim Lemon [ctb],\n  Finn Lindgren [ctb],\n  Josh O'Brien [ctb],\n  Joseph O'Rourke [ctb],\n  Patrick Hausmann [ctb]",
         "Maintainer": "Edzer Pebesma <edzer.pebesma@uni-muenster.de>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-02-01 09:40:02 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:49:21 UTC; unix",
-        "Archs": "sp.so.dSYM",
-        "RemoteType": "standard",
-        "RemotePkgRef": "sp",
-        "RemoteRef": "sp",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "2.2-0"
+        "Encoding": "UTF-8",
+        "Built": "R 4.5.0; x86_64-pc-linux-gnu; 2025-04-06 04:42:29 UTC; unix"
       }
     },
     "spacesXYZ": {
@@ -3440,16 +3331,9 @@
         "Packaged": "2026-03-29 20:56:01 UTC; edzer",
         "Author": "Edzer Pebesma [aut, cre] (ORCID:\n    <https://orcid.org/0000-0001-8049-7069>),\n  Michael Sumner [ctb] (ORCID: <https://orcid.org/0000-0002-2471-7511>),\n  Etienne Racine [ctb],\n  Adriano Fantini [ctb],\n  David Blodgett [ctb],\n  Krzysztof Dyba [ctb] (ORCID: <https://orcid.org/0000-0002-8614-3816>)",
         "Maintainer": "Edzer Pebesma <edzer.pebesma@uni-muenster.de>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-04-03 05:10:02 UTC",
-        "Built": "R 4.5.2; ; 2026-04-03 06:31:11 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "stars",
-        "RemotePkgRef": "stars",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.7-2"
+        "Built": "R 4.5.0; ; 2026-09-24 21:50:41 UTC; unix"
       }
     },
     "stringdist": {
@@ -3513,15 +3397,9 @@
         "Author": "Marek Gagolewski [aut, cre, cph]\n    (<https://orcid.org/0000-0003-0637-6028>),\n  Bartek Tartanus [ctb],\n  Unicode, Inc. and others [ctb] (ICU4C source code, Unicode Character\n    Database)",
         "Maintainer": "Marek Gagolewski <marek@gagolewski.com>",
         "License_is_FOSS": "yes",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-03-27 13:10:02 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:46:23 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "stringi",
-        "RemoteRef": "stringi",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "1.8.7"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:32:31 UTC; unix"
       }
     },
     "stringr": {
@@ -3552,7 +3430,14 @@
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-11-04 14:00:02 UTC",
-        "Built": "R 4.5.0; ; 2025-11-04 17:37:12 UTC; unix"
+        "Built": "R 4.5.0; ; 2025-11-04 17:37:12 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "stringr",
+        "RemotePkgRef": "stringr",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.6.0"
       }
     },
     "sys": {
@@ -3581,9 +3466,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-03-31 21:48:25 UTC; unix",
         "Archs": "sys.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "sys",
         "RemoteRef": "sys",
+        "RemotePkgRef": "sys",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "3.4.3"
       }
@@ -3614,10 +3500,9 @@
         "NeedsCompilation": "yes",
         "Packaged": "2025-07-18 09:43:54 UTC; rhijm",
         "Author": "Robert J. Hijmans [cre, aut] (ORCID:\n    <https://orcid.org/0000-0001-5872-2872>),\n  Márcia Barbosa [ctb] (ORCID: <https://orcid.org/0000-0001-8972-7713>),\n  Roger Bivand [ctb] (ORCID: <https://orcid.org/0000-0003-2392-6140>),\n  Andrew Brown [ctb] (ORCID: <https://orcid.org/0000-0002-4565-533X>),\n  Michael Chirico [ctb] (ORCID: <https://orcid.org/0000-0003-0787-087X>),\n  Emanuele Cordano [ctb] (ORCID: <https://orcid.org/0000-0002-3508-5898>),\n  Krzysztof Dyba [ctb] (ORCID: <https://orcid.org/0000-0002-8614-3816>),\n  Edzer Pebesma [ctb] (ORCID: <https://orcid.org/0000-0001-8049-7069>),\n  Barry Rowlingson [ctb] (ORCID: <https://orcid.org/0000-0002-8586-6625>),\n  Michael D. Sumner [ctb] (ORCID:\n    <https://orcid.org/0000-0002-2471-7511>)",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2025-07-21 04:10:02 UTC",
-        "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-07-21 04:44:25 UTC; unix",
-        "Archs": "terra.so.dSYM"
+        "Built": "R 4.5.0; x86_64-pc-linux-gnu; 2025-07-22 05:11:09 UTC; unix"
       }
     },
     "tibble": {
@@ -3653,7 +3538,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-01-11 10:10:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-01-11 11:35:41 UTC; unix",
-        "Archs": "tibble.so.dSYM"
+        "Archs": "tibble.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "tibble",
+        "RemotePkgRef": "tibble",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "3.3.1"
       }
     },
     "tidyr": {
@@ -3686,7 +3578,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-19 09:20:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-21 22:56:43 UTC; unix",
-        "Archs": "tidyr.so.dSYM"
+        "Archs": "tidyr.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "tidyr",
+        "RemotePkgRef": "tidyr",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.3.2"
       }
     },
     "tidyselect": {
@@ -3718,9 +3617,10 @@
         "Date/Publication": "2024-03-11 14:10:02 UTC",
         "Built": "R 4.5.0; ; 2025-04-01 15:54:40 UTC; unix",
         "RemoteType": "standard",
-        "RemotePkgRef": "tidyselect",
         "RemoteRef": "tidyselect",
+        "RemotePkgRef": "tidyselect",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.2.1"
       }
@@ -3746,16 +3646,9 @@
         "Packaged": "2026-06-15 22:44:20 UTC; yihui",
         "Author": "Yihui Xie [aut, cre, cph] (ORCID:\n    <https://orcid.org/0000-0003-0645-5666>),\n  Posit Software, PBC [cph, fnd],\n  Christophe Dervieux [ctb] (ORCID:\n    <https://orcid.org/0000-0003-4474-2498>),\n  Devon Ryan [ctb] (ORCID: <https://orcid.org/0000-0002-8549-0971>),\n  Ethan Heinzen [ctb],\n  Fernando Cagua [ctb]",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-06-16 05:10:02 UTC",
-        "Built": "R 4.5.2; ; 2026-06-16 05:51:33 UTC; unix",
-        "RemoteType": "standard",
-        "RemoteRef": "tinytex",
-        "RemotePkgRef": "tinytex",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.60"
+        "Built": "R 4.5.0; ; 2026-09-25 01:34:05 UTC; unix"
       }
     },
     "tmap": {
@@ -3859,9 +3752,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-04-01 06:32:38 UTC; unix",
         "Archs": "tzdb.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "tzdb",
         "RemoteRef": "tzdb",
+        "RemotePkgRef": "tzdb",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "0.5.0"
       }
@@ -3894,7 +3788,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-03-11 11:20:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-03-11 15:38:43 UTC; unix",
-        "Archs": "units.so.dSYM"
+        "Archs": "units.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "units",
+        "RemotePkgRef": "units",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.0-1"
       }
     },
     "utf8": {
@@ -3924,9 +3825,10 @@
         "Built": "R 4.5.0; aarch64-apple-darwin20; 2025-06-08 20:24:56 UTC; unix",
         "Archs": "utf8.so.dSYM",
         "RemoteType": "standard",
-        "RemotePkgRef": "utf8",
         "RemoteRef": "utf8",
+        "RemotePkgRef": "utf8",
         "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "aarch64-apple-darwin20",
         "RemoteSha": "1.2.6"
       }
@@ -3962,7 +3864,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-04-11 06:20:03 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-04-15 04:58:47 UTC; unix",
-        "Archs": "vctrs.so.dSYM"
+        "Archs": "vctrs.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "vctrs",
+        "RemotePkgRef": "vctrs",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.7.3"
       }
     },
     "viridisLite": {
@@ -3989,7 +3898,14 @@
         "Author": "Simon Garnier [aut, cre],\n  Noam Ross [ctb, cph],\n  Bob Rudis [ctb, cph],\n  Marco Sciaini [ctb, cph],\n  Antônio Pedro Camargo [ctb, cph],\n  Cédric Scherer [ctb, cph]",
         "Repository": "CRAN",
         "Date/Publication": "2026-02-04 06:40:10 UTC",
-        "Built": "R 4.5.2; ; 2026-02-07 09:05:34 UTC; unix"
+        "Built": "R 4.5.2; ; 2026-02-07 09:05:34 UTC; unix",
+        "RemoteType": "standard",
+        "RemoteRef": "viridisLite",
+        "RemotePkgRef": "viridisLite",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.4.3"
       }
     },
     "vroom": {
@@ -4025,7 +3941,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2026-03-31 05:10:02 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-03-31 08:24:20 UTC; unix",
-        "Archs": "vroom.so.dSYM"
+        "Archs": "vroom.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "vroom",
+        "RemotePkgRef": "vroom",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "1.7.1"
       }
     },
     "withr": {
@@ -4053,15 +3976,9 @@
         "Packaged": "2024-10-28 10:58:18 UTC; lionel",
         "Author": "Jim Hester [aut],\n  Lionel Henry [aut, cre],\n  Kirill Müller [aut],\n  Kevin Ushey [aut],\n  Hadley Wickham [aut],\n  Winston Chang [aut],\n  Jennifer Bryan [ctb],\n  Richard Cotton [ctb],\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Lionel Henry <lionel@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2024-10-28 13:30:02 UTC",
-        "Built": "R 4.5.0; ; 2025-03-31 21:42:13 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "withr",
-        "RemoteRef": "withr",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "3.0.2"
+        "Built": "R 4.5.0; ; 2026-09-24 22:39:05 UTC; unix"
       }
     },
     "wk": {
@@ -4089,7 +4006,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-18 06:10:16 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-19 08:52:22 UTC; unix",
-        "Archs": "wk.so.dSYM"
+        "Archs": "wk.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "wk",
+        "RemotePkgRef": "wk",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "0.9.5"
       }
     },
     "xfun": {
@@ -4115,17 +4039,9 @@
         "Packaged": "2026-07-09 05:04:56 UTC; yihui",
         "Author": "Yihui Xie [aut, cre, cph] (ORCID:\n    <https://orcid.org/0000-0003-0645-5666>, URL: https://yihui.org),\n  Wush Wu [ctb],\n  Daijiang Li [ctb],\n  Xianying Tan [ctb],\n  Salim Brüggemann [ctb] (ORCID: <https://orcid.org/0000-0002-5329-5987>),\n  Christophe Dervieux [ctb]",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-07-09 10:50:02 UTC",
-        "Built": "R 4.5.2; aarch64-apple-darwin20; 2026-07-09 11:11:07 UTC; unix",
-        "Archs": "xfun.so.dSYM",
-        "RemoteType": "standard",
-        "RemoteRef": "xfun",
-        "RemotePkgRef": "xfun",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemoteReposName": "CRAN",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "0.60"
+        "Built": "R 4.5.0; aarch64-apple-darwin20; 2026-09-25 01:33:47 UTC; unix"
       }
     },
     "xtable": {
@@ -4145,18 +4061,13 @@
         "URL": "http://xtable.r-forge.r-project.org/",
         "Depends": "R (>= 2.10.0)",
         "License": "GPL (>= 2)",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "NeedsCompilation": "no",
         "Packaged": "2019-04-21 10:56:51 UTC; dsco036",
         "Author": "David B. Dahl [aut],\n  David Scott [aut, cre],\n  Charles Roosen [aut],\n  Arni Magnusson [aut],\n  Jonathan Swinton [aut],\n  Ajay Shah [ctb],\n  Arne Henningsen [ctb],\n  Benno Puetz [ctb],\n  Bernhard Pfaff [ctb],\n  Claudio Agostinelli [ctb],\n  Claudius Loehnert [ctb],\n  David Mitchell [ctb],\n  David Whiting [ctb],\n  Fernando da Rosa [ctb],\n  Guido Gay [ctb],\n  Guido Schulz [ctb],\n  Ian Fellows [ctb],\n  Jeff Laake [ctb],\n  John Walker [ctb],\n  Jun Yan [ctb],\n  Liviu Andronic [ctb],\n  Markus Loecher [ctb],\n  Martin Gubri [ctb],\n  Matthieu Stigler [ctb],\n  Robert Castelo [ctb],\n  Seth Falcon [ctb],\n  Stefan Edwards [ctb],\n  Sven Garbade [ctb],\n  Uwe Ligges [ctb]",
         "Date/Publication": "2019-04-21 12:20:03 UTC",
-        "Built": "R 4.5.0; ; 2025-03-31 21:41:48 UTC; unix",
-        "RemoteType": "standard",
-        "RemotePkgRef": "xtable",
-        "RemoteRef": "xtable",
-        "RemoteRepos": "https://cloud.r-project.org",
-        "RemotePkgPlatform": "aarch64-apple-darwin20",
-        "RemoteSha": "1.8-4"
+        "Encoding": "UTF-8",
+        "Built": "R 4.5.0; ; 2025-04-06 04:42:13 UTC; unix"
       }
     },
     "yaml": {
@@ -4185,7 +4096,14 @@
         "Repository": "CRAN",
         "Date/Publication": "2025-12-10 07:00:01 UTC",
         "Built": "R 4.5.2; aarch64-apple-darwin20; 2025-12-10 09:31:17 UTC; unix",
-        "Archs": "yaml.so.dSYM"
+        "Archs": "yaml.so.dSYM",
+        "RemoteType": "standard",
+        "RemoteRef": "yaml",
+        "RemotePkgRef": "yaml",
+        "RemoteRepos": "https://cloud.r-project.org",
+        "RemoteReposName": "CRAN",
+        "RemotePkgPlatform": "aarch64-apple-darwin20",
+        "RemoteSha": "2.3.12"
       }
     },
     "yyjsonr": {
@@ -4228,1118 +4146,26 @@
     }
   },
   "files": {
-    ".claude/settings.local.json": {
-      "checksum": "9e9f425c24005445bfaa9a86f80de16c"
-    },
-    ".gitattributes": {
-      "checksum": "63a8f9725cacd725dcd776c195242b5f"
-    },
-    ".playwright-mcp/console-2026-07-12T00-47-30-716Z.log": {
-      "checksum": "399aed58ad6c202728b1db82cd4dcd79"
-    },
-    ".playwright-mcp/page-2026-07-12T00-47-31-036Z.yml": {
-      "checksum": "f18924a31afe4fd2c5657ac39373e1bb"
-    },
-    ".playwright-mcp/page-2026-07-12T00-47-58-715Z.yml": {
-      "checksum": "e6388a8033b0eef2840152834cd01625"
-    },
-    ".playwright-mcp/page-2026-07-12T00-48-21-809Z.yml": {
-      "checksum": "007f15527abf439ba6de8ad2cd44b4e8"
-    },
-    ".posit/publish/deployments/deployment-GV7Q.toml": {
-      "checksum": "cb7e4b2b0bfc88cf10550802f9b5a5fe"
-    },
-    ".posit/publish/deployments/deployment-RFJ1.toml": {
-      "checksum": "e5da02f7b12b36b07e26bdde2c18d206"
-    },
-    ".posit/publish/shiny-atlas-brasil-1J8C.toml": {
-      "checksum": "017fc0ddc60d9c7cc2bd9ff85deaa4bc"
-    },
-    ".posit/publish/shiny-atlas-brasil-HS9O.toml": {
-      "checksum": "41c7d7e9d8b622e93a447efd1ca12fe6"
-    },
-    ".Rprofile": {
-      "checksum": "1f7110899fb01c37467c9238d5745d71"
-    },
     "app.R": {
-      "checksum": "fc77f4591108ad1d14681db2010fcf34"
-    },
-    "data-raw/adh_radar_base_2012_2024.xlsx": {
-      "checksum": "0510362f84161b0a8546ed5a2e167c1c"
-    },
-    "data-raw/atlas_data.zip": {
-      "checksum": "d5ec6c69ae6efa966bc767199afe5033"
-    },
-    "data-raw/atlas_data/dados_belem/base final RM Bel‚m/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_belem/base final RM Bel‚m/A - DICIONµRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_belem/base final RM Bel‚m/RM 61500 Bel‚m - Base UDH 2000_2010.xlsx": {
-      "checksum": "f83ab3161c7bebffcbc4d53145cbd058"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_RM_region.dbf": {
-      "checksum": "bb64516c3b2e0eee166989c94f1e7bb6"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_RM_region.shp": {
-      "checksum": "f220aef7de43bf91caae82e16271ef86"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_RM_region.shx": {
-      "checksum": "5ba0007eb72bea51cab7c5834e9e3e5d"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_UDH_region.dbf": {
-      "checksum": "7cccb74b1fb0059111d963bec003e3af"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_UDH_region.shp": {
-      "checksum": "cfb5966bb4ad019b9f989f3ca8796aea"
-    },
-    "data-raw/atlas_data/dados_belem/SH RM_Belem/RM_Belem_UDH_region.shx": {
-      "checksum": "fa536f4ede2a07d8d15a9f2eb9efdb52"
-    },
-    "data-raw/atlas_data/dados_bh/base final RM Belo Horizonte/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_bh/base final RM Belo Horizonte/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_bh/base final RM Belo Horizonte/RM 63100 Belo Horizonte - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "131822652ec5bff1757254043b4369cd"
-    },
-    "data-raw/atlas_data/dados_bh/base final RM Belo Horizonte/RM 63100 Belo Horizonte - Base UDH 2000_2010.xlsx": {
-      "checksum": "95efbd06a2b0f723c7e42aba94a5cdf3"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_Regional_region.dbf": {
-      "checksum": "d1761d2f7f07301adc0d75ad046be2db"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_Regional_region.shp": {
-      "checksum": "70422c6b4e57d87a1c96fa67bb0e2755"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_Regional_region.shx": {
-      "checksum": "381174bd7cc98ae89fd4946cab6efd9c"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_RM_region.dbf": {
-      "checksum": "9903ae96781623c8fe96a012d764b950"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_RM_region.shp": {
-      "checksum": "329ad4b3848bc14c5e5f38f585ef0e4c"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_RM_region.shx": {
-      "checksum": "95ddc90a73f673cc78f1c2dfe060a24f"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_UDH_region.dbf": {
-      "checksum": "3419167214a8fd586d1166f4e15a4f87"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_UDH_region.shp": {
-      "checksum": "b1b43d8fed7615743970169a2aa86a2f"
-    },
-    "data-raw/atlas_data/dados_bh/SH RM_Belo_Horizonte/RM_BeloHorizonte_UDH_region.shx": {
-      "checksum": "0e67632c547f3d11de4148cef93d1c1e"
-    },
-    "data-raw/atlas_data/dados_bs/base final RM Baixada Santista/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_bs/base final RM Baixada Santista/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_bs/base final RM Baixada Santista/RM 63501 BSantista - Base UDH 2000_2010 corrigida.xlsx": {
-      "checksum": "c060f6b9a3fd8267bb19bbf796d00eee"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_RM_region.dbf": {
-      "checksum": "07ed5ca91e8860f20e83b23202c664a2"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_RM_region.shp": {
-      "checksum": "22e39e8910d724ee6569b09d562ed8fa"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_RM_region.shx": {
-      "checksum": "2a0b49cc7e3980fa3dada0a289402fcd"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_UDH_region.dbf": {
-      "checksum": "77d9bafe6e218df9c76774d351cc05b7"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_UDH_region.shp": {
-      "checksum": "aceb0a6b14a65d561b35e2b3a33af23b"
-    },
-    "data-raw/atlas_data/dados_bs/SH RM_Baixada_Santista/RM_Baixada_Santista_UDH_region.shx": {
-      "checksum": "56c56acfabc1c717040e4cbe4b1aac29"
-    },
-    "data-raw/atlas_data/dados_campinas/Base final RM Campinas/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_campinas/Base final RM Campinas/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_campinas/Base final RM Campinas/RM 63502 Campinas - Base UDH 2000_2010 corrigida VERSاO 24JUL17.xlsx": {
-      "checksum": "d9b6fdf693d62fa866de7ea88e23de11"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_RM_region.dbf": {
-      "checksum": "1084eee53ee009f8026a7c970a5bb4e7"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_RM_region.shp": {
-      "checksum": "ec5e7ebae1dd4957954539c57dc2a17b"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_RM_region.shx": {
-      "checksum": "452b3eba7a245692ede6efaada14ff8d"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_UDH_Atlas_novo_region.dbf": {
-      "checksum": "a6b6205ba76dbb67592d06c3c47367e5"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_UDH_Atlas_novo_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_UDH_Atlas_novo_region.shp": {
-      "checksum": "2b04f5ac0dd9ea4afdc2743eea4a7ff5"
-    },
-    "data-raw/atlas_data/dados_campinas/SH RM_Campinas/RM_Campinas_UDH_Atlas_novo_region.shx": {
-      "checksum": "a26cec5a9216c7b132b87a56bffca17d"
-    },
-    "data-raw/atlas_data/dados_cuiaba/base final RM Cuiab /A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_cuiaba/base final RM Cuiab /A - DICIONµRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_cuiaba/base final RM Cuiab /RM 65100 Cuiab  - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "bb0c5569e66e74e6b25174e76433ebaf"
-    },
-    "data-raw/atlas_data/dados_cuiaba/base final RM Cuiab /RM 65100 Cuiab  - Base UDH 2000_2010.xlsx": {
-      "checksum": "3e97c660d29cff4e530840417b6bb8c9"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_Regional_region.dbf": {
-      "checksum": "ab66b57e1c87ca2170a1cd10ed81f674"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_Regional_region.shp": {
-      "checksum": "c652212266d17d8b1e478a11274139c6"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_Regional_region.shx": {
-      "checksum": "b422c6d8747f9cad7c98eb8275e0d987"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_RM_region.dbf": {
-      "checksum": "b18d5ee7ca1c0e516af34342c625937b"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_RM_region.shp": {
-      "checksum": "097337849ae65c90a004fb68767a864f"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_RM_region.shx": {
-      "checksum": "67f90279932c295f54bac7800e6bba76"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_UDH_region.dbf": {
-      "checksum": "78ab7a34798145eeea1ead1dba71b0fe"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_UDH_region.shp": {
-      "checksum": "30bfaabf8cd519fd62fafb672812ff2b"
-    },
-    "data-raw/atlas_data/dados_cuiaba/SH RM_Cuiaba/RM_Cuiaba_UDH_region.shx": {
-      "checksum": "57abc125c1eeebec6b16db52ebe8a2e0"
-    },
-    "data-raw/atlas_data/dados_curitiba/base final RM Curitiba/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_curitiba/base final RM Curitiba/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_curitiba/base final RM Curitiba/RM 64100 Curitiba - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "914221167e31ce6c167603cae0906f2d"
-    },
-    "data-raw/atlas_data/dados_curitiba/base final RM Curitiba/RM 64100 Curitiba - Base UDH 2000_2010.xlsx": {
-      "checksum": "4a499af8d6375d2f50bce20076696bc7"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_Nova_Regional_region.dbf": {
-      "checksum": "9137b314f8f447aaf73814586b817351"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_Nova_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_Nova_Regional_region.shp": {
-      "checksum": "be4323fb26d7747c237fa2229d370d0f"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_Nova_Regional_region.shx": {
-      "checksum": "acbf3e09f6c9a181329e6810d167867c"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_RM_region.dbf": {
-      "checksum": "12b7c68e90add49cfa2611bcbee384f7"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_RM_region.shp": {
-      "checksum": "2ebaf21858f0ac71b2131a1688f5f212"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_RM_region.shx": {
-      "checksum": "b123543dd7843cf5e110acba521253bb"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_UDH_region.dbf": {
-      "checksum": "31b4db1f416c9cc2333537ffba4e53e4"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_UDH_region.shp": {
-      "checksum": "a10d2236fc4ce34f2e991ee22c0a7760"
-    },
-    "data-raw/atlas_data/dados_curitiba/SH RM_Curitiba/RM_Curitiba_UDH_region.shx": {
-      "checksum": "60d11291aef4f2f5787c97c26e1f212e"
-    },
-    "data-raw/atlas_data/dados_df/base final RIDE DF/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_df/base final RIDE DF/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_df/base final RIDE DF/RM 65300 Ride DF - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "ac017f01ff45490cf1a80dd9c6d6e025"
-    },
-    "data-raw/atlas_data/dados_df/base final RIDE DF/RM 65300 Ride DF - Base UDH 2000_2010.xlsx": {
-      "checksum": "f6a196651b415afd724a627766645a7b"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_Regional_region.dbf": {
-      "checksum": "09e92d058bf61c2de8acf0d124817893"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_Regional_region.shp": {
-      "checksum": "7f4712f17bb1de2fe21adf37c199429e"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_Regional_region.shx": {
-      "checksum": "ccbaac0f8fc3806929aa55605c7bd08c"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_RM_region.dbf": {
-      "checksum": "486bb503f011b87c6dcbecc6173212e9"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_RM_region.shp": {
-      "checksum": "6227c396bbc7c1059e30095ba71b4779"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_RM_region.shx": {
-      "checksum": "a9babcd4334e8e996ffd26e551d89cff"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_UDH_region.dbf": {
-      "checksum": "d2607194b7b2a673cf93e5ea50492d4e"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_UDH_region.shp": {
-      "checksum": "306a31927ad28d85ae4657fbee0db8a8"
-    },
-    "data-raw/atlas_data/dados_df/SH RIDE_DF/RM_RIDE_UDH_region.shx": {
-      "checksum": "e4b8ba6c2551b650a46729b8bd85bdd8"
-    },
-    "data-raw/atlas_data/dados_florianopolis/base final RM Florianขpolis/A - Base 24 RMs 2000_2010.xlsx": {
-      "checksum": "e4646c5c21488d57db5395afe4b7e02e"
-    },
-    "data-raw/atlas_data/dados_florianopolis/base final RM Florianขpolis/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_florianopolis/base final RM Florianขpolis/RM 64200 Florianขpolis - Base UDH 2000_2010.xlsx": {
-      "checksum": "e30154d6e4f14455106e2eb9221f3a35"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_RM_region.dbf": {
-      "checksum": "2e2353cb17e8d4dcd583b842303dd7ef"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_RM_region.shp": {
-      "checksum": "3de5efda8002dcd22b37f4663f77932e"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_RM_region.shx": {
-      "checksum": "aa4708119799739e66629d291730ccb3"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_UDH_region.dbf": {
-      "checksum": "883a8416b1e4c3303c1b8d686b4674de"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_UDH_region.shp": {
-      "checksum": "ab5534409932af33c6b9ca4153efc4e0"
-    },
-    "data-raw/atlas_data/dados_florianopolis/SH RM Florianขpolis/RM_Florianopolis_por_UDH_region.shx": {
-      "checksum": "49e343a4597b1312a4c32331843516a4"
-    },
-    "data-raw/atlas_data/dados_fortaleza/base final RM Fortaleza/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_fortaleza/base final RM Fortaleza/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_fortaleza/base final RM Fortaleza/RM 62300 Fortaleza - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "3f609cf87cd24ca30ed32836b0de16f0"
-    },
-    "data-raw/atlas_data/dados_fortaleza/base final RM Fortaleza/RM 62300 Fortaleza - Base UDH 2000_2010.xlsx": {
-      "checksum": "5661dc68dad10c4dd3cae0efd3129b7c"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_Regional_region.dbf": {
-      "checksum": "b9d7e09b0262a97636e65a0b3914fb78"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_Regional_region.shp": {
-      "checksum": "5b0265ec229c6394ed1addee60d5da16"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_Regional_region.shx": {
-      "checksum": "8fde61ae4b67379c16edd07310695d81"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_RM_region.dbf": {
-      "checksum": "d1a018ec9dd92f1089ecc68dcee0bc07"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_RM_region.shp": {
-      "checksum": "22e13fc375e195e59fa0804b4e796ebe"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_RM_region.shx": {
-      "checksum": "f1f88499488ce58c4e1bf63e7f5349aa"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_UDH_3_region.dbf": {
-      "checksum": "acaba77f12032ee7980e4a32bee90540"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_UDH_3_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_UDH_3_region.shp": {
-      "checksum": "493dd66c64d809ce5effd145a92a3b57"
-    },
-    "data-raw/atlas_data/dados_fortaleza/SH RM_Fortaleza/RM_Fortaleza_UDH_3_region.shx": {
-      "checksum": "7cd506d23ccdfd0dffd0835e05227376"
-    },
-    "data-raw/atlas_data/dados_goiania/base final RM Goiania/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_goiania/base final RM Goiania/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_goiania/base final RM Goiania/RM 65200 Goiハia - Base UDH 2000_2010.xlsx": {
-      "checksum": "6c121f91d2b1d49b8584cd1118ac0585"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_RM_region.dbf": {
-      "checksum": "72a0ad03540c11dc9dfd79d9b13b0a90"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_RM_region.shp": {
-      "checksum": "4b7b5a1c884e5b18070f5e7fbec6df43"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_RM_region.shx": {
-      "checksum": "9e31b6d87a2668e9104d16f5f605a1d8"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_UDH_region.dbf": {
-      "checksum": "2301152a6dbcca6749ca15ddea04e453"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_UDH_region.shp": {
-      "checksum": "b2d39f4f6000c05e4778118b269a14b1"
-    },
-    "data-raw/atlas_data/dados_goiania/SH RM_Goiania/RM_Goiania_UDH_region.shx": {
-      "checksum": "efd066af794d62b849dc3bfb7b9dd3a7"
-    },
-    "data-raw/atlas_data/dados_maceio/base final RM Maceiข/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_maceio/base final RM Maceiข/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_maceio/base final RM Maceiข/RM 62700 Maceio - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "18ae2c2a3ee8e609b6b2274f507bd154"
-    },
-    "data-raw/atlas_data/dados_maceio/base final RM Maceiข/RM 62700 Maceio - Base UDH 2000_2010.xlsx": {
-      "checksum": "91394cc46e55361b503d3f0f0a622268"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_Regional_region.dbf": {
-      "checksum": "a63e8b7a8a84c2529cad527e3abf32f9"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_Regional_region.shp": {
-      "checksum": "d2201b5e55e916d7423b3860eb5c4f5d"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_Regional_region.shx": {
-      "checksum": "1e935dbc34ee45292ed7d21e94a4eb81"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_RM_region.dbf": {
-      "checksum": "2d8672ec8d9975eede512042aef33588"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_RM_region.shp": {
-      "checksum": "2c6f8783d68fda62c1009537cacd321a"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_RM_region.shx": {
-      "checksum": "ff814c5c9d82dca6bb104013a58b9e60"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_UDH_region.dbf": {
-      "checksum": "ef040390f22b16b6179b04e1aebffb81"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_UDH_region.shp": {
-      "checksum": "5143b385594f4fa0079f2c8954ee3f51"
-    },
-    "data-raw/atlas_data/dados_maceio/SH RM_Maceio/RM_Maceio_UDH_region.shx": {
-      "checksum": "0249b4e93a05519056b64b457b59bbb4"
-    },
-    "data-raw/atlas_data/dados_manaus/base final RM Manaus/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_manaus/base final RM Manaus/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_manaus/base final RM Manaus/RM 61300 Manaus - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "39e42f0806d4f4f5345e57428187a027"
-    },
-    "data-raw/atlas_data/dados_manaus/base final RM Manaus/RM 61300 Manaus - Base UDH 2000_2010.xlsx": {
-      "checksum": "92953d9f24d391dfbbd7081d2e7f0bd8"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_Regional_2_region.dbf": {
-      "checksum": "347bfbd29082995c2cc15e947423a5f9"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_Regional_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_Regional_2_region.shp": {
-      "checksum": "83604b07fe604aa878cd9ce245713798"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_Regional_2_region.shx": {
-      "checksum": "5d62e801a5b02b65d1599e830659e9f4"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_RM_region.dbf": {
-      "checksum": "46decf0afbd07380fe5009a038d2c54c"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_RM_region.shp": {
-      "checksum": "350e616aaad31de8a0426237be2e0cb8"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_RM_region.shx": {
-      "checksum": "4b28a6c95e71ea9bc2f9da96c66e59ff"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_UDH_2_region.dbf": {
-      "checksum": "e0126af1a3798fa0c68399dc8b1b2ef4"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_UDH_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_UDH_2_region.shp": {
-      "checksum": "6466ca1fdeeacbc4be699712bb24d712"
-    },
-    "data-raw/atlas_data/dados_manaus/SH RM_Manaus/RM_Manaus_UDH_2_region.shx": {
-      "checksum": "abc10f3afdcad32db9402d6d88a2a8ef"
-    },
-    "data-raw/atlas_data/dados_natal/base final RM Natal/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_natal/base final RM Natal/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_natal/base final RM Natal/RM 62400 Natal - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "4becb15dd76a6d8c86c110809cab7415"
-    },
-    "data-raw/atlas_data/dados_natal/base final RM Natal/RM 62400 Natal - Base UDH 2000_2010.xlsx": {
-      "checksum": "25a264ec78a6c4d7d90b8acb82cda301"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_Regional_region.dbf": {
-      "checksum": "cedf7e0fa5851a4e2fd5f8765b031d75"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_Regional_region.shp": {
-      "checksum": "82bc9c64b95f039aa9cddeaf80c57ed6"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_Regional_region.shx": {
-      "checksum": "aa20a8bda0fd5704b9834bd5bdf15e77"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_RM_2_region.dbf": {
-      "checksum": "6088580ef2bcaea332bfa7055fa03a1e"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_RM_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_RM_2_region.shp": {
-      "checksum": "28d0cf99034dd1e3caf046ff56c5994f"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_RM_2_region.shx": {
-      "checksum": "635f90f5dfd27b082618dcf3df39b917"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_UDH_2_region.dbf": {
-      "checksum": "145c9e55318fbdcc038a2911aaee9a74"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_UDH_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_UDH_2_region.shp": {
-      "checksum": "8ad58b4cc728031852f1ed493d0d3690"
-    },
-    "data-raw/atlas_data/dados_natal/SH RM_Natal/RM_Natal_UDH_2_region.shx": {
-      "checksum": "99afa35c93a72fc61b57170f09bac86e"
-    },
-    "data-raw/atlas_data/dados_pa/base final RM Porto Alegre/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_pa/base final RM Porto Alegre/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_pa/base final RM Porto Alegre/RM 64300 Porto Alegre - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "91c61d8a7563209e8ce4909079149b92"
-    },
-    "data-raw/atlas_data/dados_pa/base final RM Porto Alegre/RM 64300 Porto Alegre - Base UDH 2000_2010.xlsx": {
-      "checksum": "b83a9142661267798fd0188a661af065"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_Regional_region.dbf": {
-      "checksum": "2b27ef00c875a888382d3506cfbf3ed3"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_Regional_region.shp": {
-      "checksum": "972a2be1865673df243f8e7f7353ad1b"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_Regional_region.shx": {
-      "checksum": "2e92d0cc6a66cf950db773788258a8f6"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_RM_region.dbf": {
-      "checksum": "90520508b2d1a7250eba6721f525bcaf"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_RM_region.shp": {
-      "checksum": "1cfd77a809c23e6afb387f6d324249cf"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_RM_region.shx": {
-      "checksum": "ad07c47456f5af47a84c9711adb8920a"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_UDH_region.dbf": {
-      "checksum": "a3987779254b9d6cdc172f1583e49dd5"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_UDH_region.shp": {
-      "checksum": "3167456a2bd1d722044d4f63827109ea"
-    },
-    "data-raw/atlas_data/dados_pa/SH RM_Porto_Alegre/RM_PortoAlegre_UDH_region.shx": {
-      "checksum": "8c60745ffd6b78215941a110ccbbf06a"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/base final RIDE Petrolina_Juazeiro/A - Base 24 RMs 2000_2010.xlsx": {
-      "checksum": "e4646c5c21488d57db5395afe4b7e02e"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/base final RIDE Petrolina_Juazeiro/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/base final RIDE Petrolina_Juazeiro/RIDE 62601 Petrolina_Juazeiro - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "9f1bdee6b1c493e19dc70142c0fb7769"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/base final RIDE Petrolina_Juazeiro/RIDE 62601 Petrolina_Juazeiro - Base UDH 2000_2010.xlsx": {
-      "checksum": "9792cfdce6c631dc0396828d614f419a"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_Regional_region.dbf": {
-      "checksum": "368c60bf01b9f4bcb05cdbbe7420b2b4"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_Regional_region.shp": {
-      "checksum": "8a1ea2763054c4ff62a95b53d8aa3a9a"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_Regional_region.shx": {
-      "checksum": "2315cb81ed0c622493b5fa3f1d3500fa"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_RM_region.dbf": {
-      "checksum": "4872fcdb2c4f998b6e614978e7b2c43c"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_RM_region.shp": {
-      "checksum": "4b2fc2174d26b30efab246b045dd804a"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_RM_region.shx": {
-      "checksum": "1b6a1be8a7d10b7c81bc8b9a3745ed19"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_UDH_region.dbf": {
-      "checksum": "4849751fa972478306aefe1cc2b1d42b"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_UDH_region.shp": {
-      "checksum": "911fa095633bb7aed84e1e0bee9034fe"
-    },
-    "data-raw/atlas_data/dados_petrolina_juazeiro/SH RIDE Petrolina_Juazeiro/RIDE_Petrolina_por_UDH_region.shx": {
-      "checksum": "115532f6eb3dd17f7d123e533291744b"
-    },
-    "data-raw/atlas_data/dados_recife/base final RM Recife/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_recife/base final RM Recife/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_recife/base final RM Recife/RM 62600 Recife - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "eb0057f1794847fa572e332bcdf0b203"
-    },
-    "data-raw/atlas_data/dados_recife/base final RM Recife/RM 62600 Recife - Base UDH 2000_2010.xlsx": {
-      "checksum": "58b793b2d4842f96f452a36eebff0050"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_Regional_region.dbf": {
-      "checksum": "ba392e0697c44513d847b19c1072d1ba"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_Regional_region.shp": {
-      "checksum": "e4790ee68750d44159e9bf056915fdff"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_Regional_region.shx": {
-      "checksum": "cb620bbd9314bf87ce9b345e2ab5a895"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_RM_region.dbf": {
-      "checksum": "2db4366535021f576e72f7d2407ddda8"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_RM_region.shp": {
-      "checksum": "07ebbdfb3585f84fcaddfd6d14e11622"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_RM_region.shx": {
-      "checksum": "ac7f038fabc8fca489f91757135fcb8e"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_UDH_region.dbf": {
-      "checksum": "c6694b7b201365a2ded972ad5562db12"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_UDH_region.shp": {
-      "checksum": "bf8062973dd622b1744062999340639d"
-    },
-    "data-raw/atlas_data/dados_recife/SH RM_Recife/RM_Recife_UDH_region.shx": {
-      "checksum": "a9600ab8a6adf0a3c7aa04a51d30fb2d"
-    },
-    "data-raw/atlas_data/dados_rj/base final RM Rio de Janeiro/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_rj/base final RM Rio de Janeiro/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_rj/base final RM Rio de Janeiro/RM 63300 Rio de Janeiro - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "49586fc18746be36f1cafe1665e52f57"
-    },
-    "data-raw/atlas_data/dados_rj/base final RM Rio de Janeiro/RM 63300 Rio de Janeiro - Base UDH 2000_2010.xlsx": {
-      "checksum": "67ec03e8e0a5a5802a2763f13f192077"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_Regional_region.dbf": {
-      "checksum": "694d109fd48297ab37a7f3048ecbe72b"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_Regional_region.shp": {
-      "checksum": "ea3326a8af7d5c004e7b2d5a4d3a6fd0"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_Regional_region.shx": {
-      "checksum": "291e74f524aa3998353c131f58b91c0f"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_RM_2_region.dbf": {
-      "checksum": "39806ca96dfad5853b7e36d15e0118e0"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_RM_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_RM_2_region.shp": {
-      "checksum": "e6870753b2545b5f49410ec13e5f349c"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_RM_2_region.shx": {
-      "checksum": "e8a4118e46e9dddb2b816d57af0002d5"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_UDH_3_region.dbf": {
-      "checksum": "df0b09aacbc225dbbc259b3180e9682b"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_UDH_3_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_UDH_3_region.shp": {
-      "checksum": "80a4037f64be5b85758f480768e34c00"
-    },
-    "data-raw/atlas_data/dados_rj/SH RM_Rio_de_Janeiro/RM_RiodeJaneiro_UDH_3_region.shx": {
-      "checksum": "5a6a1e789616810a3b98855d421f782e"
-    },
-    "data-raw/atlas_data/dados_salvador/base final RM Salvador/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_salvador/base final RM Salvador/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_salvador/base final RM Salvador/RM 62900 Salvador - Base UDH 2000_2010.xlsx": {
-      "checksum": "910c66edeb9b53766c39a423dae664ba"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_RM_2_region.dbf": {
-      "checksum": "c6f4474a078c61a477641c23e9d79ed3"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_RM_2_region.prj": {
-      "checksum": "e1d31bb019e457611daa2a512d2b71c0"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_RM_2_region.shp": {
-      "checksum": "9abc83eec03e86c90cea0e45c64a38cd"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_RM_2_region.shx": {
-      "checksum": "1a72c86125e263196c13bbe8e4d9496f"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_UDH_4_region.dbf": {
-      "checksum": "a8d61dd9e70f57099cf5a1702fd2ecf7"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_UDH_4_region.prj": {
-      "checksum": "e1d31bb019e457611daa2a512d2b71c0"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_UDH_4_region.shp": {
-      "checksum": "d7bc7b5fdd0a66866a689d4efa1b3f13"
-    },
-    "data-raw/atlas_data/dados_salvador/SH RM_Salvador/RM_Salvador_UDH_4_region.shx": {
-      "checksum": "e5e0cb645e3cc62a73f456f4720a0815"
-    },
-    "data-raw/atlas_data/dados_sl/base final RM SÆo Lu¡s/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_sl/base final RM Sֶo Lu¡s/RM 62100 Sֶo Luis - Base UDH 2000_2010.xlsx": {
-      "checksum": "ed599161dbc1c00a4a8bb37c06d6bb7d"
-    },
-    "data-raw/atlas_data/dados_sl/base final RM Sฦo Luกs/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_RM_region.dbf": {
-      "checksum": "705650d86f66bfa9f1c88b4a356cb0e9"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_RM_region.shp": {
-      "checksum": "74f0653266ea6e4b80a5b056bc350cc6"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_RM_region.shx": {
-      "checksum": "f681c7d70b7754365fb7b76dd5111a29"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_UDH_region.dbf": {
-      "checksum": "de8eac62afe01d7cb143ccec29e4bf8c"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_UDH_region.shp": {
-      "checksum": "95e58b6cfa8a3511d12107bfa31aec58"
-    },
-    "data-raw/atlas_data/dados_sl/SH RM_Sao_Luis/RM_SaoLuis_UDH_region.shx": {
-      "checksum": "c0ca3ca0a353626641d28232f06b2b2f"
-    },
-    "data-raw/atlas_data/dados_sorocaba/base final RM Sorocaba/A - Base 24 RMs 2000_2010.xlsx": {
-      "checksum": "e4646c5c21488d57db5395afe4b7e02e"
-    },
-    "data-raw/atlas_data/dados_sorocaba/base final RM Sorocaba/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_sorocaba/base final RM Sorocaba/RM 63504 Sorocaba - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "bf32ff0981f0600791ae9ec04c0bba65"
-    },
-    "data-raw/atlas_data/dados_sorocaba/base final RM Sorocaba/RM 63504 Sorocaba - Base UDH 2000_2010.xlsx": {
-      "checksum": "775b14741ae01733c481d06f0541269a"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_Regional_region.dbf": {
-      "checksum": "ea3719a024ce40f9d5146bb997c52a02"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_Regional_region.shp": {
-      "checksum": "bd96aadd37cab42395c7f3f6c85c66e4"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_Regional_region.shx": {
-      "checksum": "0409e35fda7c0633d2b40063f5e5d1b0"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_RM_region.dbf": {
-      "checksum": "68741916310d69c6cf683c596bc61cf7"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_RM_region.shp": {
-      "checksum": "e9eae3f62442580be7dd82430039925e"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_RM_region.shx": {
-      "checksum": "c1e11149cc9a438afa47964d24329c58"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_UDH_region.dbf": {
-      "checksum": "4125574ecee5cc9262085fea115ae7f8"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_UDH_region.shp": {
-      "checksum": "f9757300e7a1b9fce15235d57f075eb5"
-    },
-    "data-raw/atlas_data/dados_sorocaba/SH RM Sorocaba/RM_Sorocaba_por_UDH_region.shx": {
-      "checksum": "1b52a6fe9fe06a1d509aa3d3fda9e60c"
-    },
-    "data-raw/atlas_data/dados_sp/base final RM Sֶo Paulo/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_sp/base final RM Sֶo Paulo/A - DICIONµRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_sp/base final RM Sֶo Paulo/RM 63500 Sֶo Paulo - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "56ac3bc8367bb01d51975cf69d7e233f"
-    },
-    "data-raw/atlas_data/dados_sp/base final RM Sֶo Paulo/RM 63500 Sֶo Paulo - Base UDH 2000_2010.xlsx": {
-      "checksum": "8f5c906416d0a92126c283a4035ebdbd"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_Regional_region.dbf": {
-      "checksum": "20105c4bbb0206c2fac01d72bcc3e053"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_Regional_region.shp": {
-      "checksum": "e066898a84778a54d5ae037caec1208e"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_Regional_region.shx": {
-      "checksum": "e6e7c2322d41cb2fb04c7fdcfeb68ed1"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_RM_region.dbf": {
-      "checksum": "c20c52d2ac8ec48762a67fd067b38886"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_RM_region.shp": {
-      "checksum": "b9d4ee7345f1e3615c1ddd88cff95275"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_RM_region.shx": {
-      "checksum": "50422048ddf290e12920c61dd1779f49"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_UDH_region.dbf": {
-      "checksum": "412293d56fcfad73ab5a4a8a9167854b"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_UDH_region.shp": {
-      "checksum": "2cc9620411126005922745a4953746ae"
-    },
-    "data-raw/atlas_data/dados_sp/SH RM Sֶo Paulo/RM_SaoPaulo_UDH_region.shx": {
-      "checksum": "44ffc064ccfd2f6af58f7c5147756928"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/base final RIDE Teresina_Timon/A - Base 24 RMs 2000_2010.xlsx": {
-      "checksum": "a184baa06564a0ba72aab0922270d6aa"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/base final RIDE Teresina_Timon/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/base final RIDE Teresina_Timon/RIDE 62200 Teresina_Timon  - Base UDH 2000_2010.xlsx": {
-      "checksum": "2700d0f8df9f972180cefbb0876605f0"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/base final RIDE Teresina_Timon/RIDE 62200 Teresina_Timon - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "199b765193a48f50f49987c220105fa1"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_Regional_region.dbf": {
-      "checksum": "0b6092a8218ba06f202dd08f15c68094"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_Regional_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_Regional_region.shp": {
-      "checksum": "65a7d312be9c793c61456e8d7959fc6a"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_Regional_region.shx": {
-      "checksum": "79d57f3dac0fc0ed6ad4edd5c53a341b"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_RM_region.dbf": {
-      "checksum": "114d9ddee0a33008de2e44f997590070"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_RM_region.shp": {
-      "checksum": "d01ea8b70dd1ffc3799396c3db2756be"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_RM_region.shx": {
-      "checksum": "64a74b5ce1c227867fb8b38b1bc626ae"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_UDH_region.dbf": {
-      "checksum": "a176e27006e6cb2de2f9fd90655640fb"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_UDH_region.shp": {
-      "checksum": "7e47552de6c7233f97ffaa990e2868ba"
-    },
-    "data-raw/atlas_data/dados_teresina_timon/SH RIDE Teresina_Timon/RIDE_Teresina_por_UDH_region.shx": {
-      "checksum": "c767a4ade41919322c31fceabe2b5555"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/base final RM VParaiba/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/base final RM VParaiba/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/base final RM VParaiba/RM 63503 VParaiba - Base UDH 2000_2010 corrigida.xlsx": {
-      "checksum": "93de230773073b286acc3c8ba901a2ce"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_RM_region.dbf": {
-      "checksum": "4a59de4fdfe078fcbaa21df7553830f9"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_RM_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_RM_region.shp": {
-      "checksum": "09b3483ff2687c832768d74183dbcc1a"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_RM_region.shx": {
-      "checksum": "717c9a977c93f06fa5b3bb514e0c0ecc"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_UDH_region.dbf": {
-      "checksum": "3f789a6b084bdc33f0ab820745ea589f"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_UDH_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_UDH_region.shp": {
-      "checksum": "14ce90b9e23476efd5d9170f4b396a37"
-    },
-    "data-raw/atlas_data/dados_valedoparaiba/SH RM_Vale_Paraiba/RM_Vale_Paraiba_UDH_region.shx": {
-      "checksum": "4b719d5b571c64cba46d388f326c690b"
-    },
-    "data-raw/atlas_data/dados_vitoria/base final RM Vitขria/A - Base 20 RMs 2000_2010.xlsx": {
-      "checksum": "9d2ab8a82fd2fdbf8543ca0a01371de2"
-    },
-    "data-raw/atlas_data/dados_vitoria/base final RM Vitขria/A - DICIONตRIO dos indicadores do Atlas.xlsx": {
-      "checksum": "2655b40e08aa4ee526419a449143a149"
-    },
-    "data-raw/atlas_data/dados_vitoria/base final RM Vitขria/RM 63200 Vitขria - Base REGIONAL 2000_2010.xlsx": {
-      "checksum": "398418dec205475e4b6ada5abb24c649"
-    },
-    "data-raw/atlas_data/dados_vitoria/base final RM Vitขria/RM 63200 Vitขria - Base UDH 2000_2010.xlsx": {
-      "checksum": "9cdea969d20f9e5b652f82342a9cc970"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_Regional_2_region.dbf": {
-      "checksum": "f607e1b3697fa97151d37a1addb084d6"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_Regional_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_Regional_2_region.shp": {
-      "checksum": "5e2925792b50c81f090c3f8dc7f937bc"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_Regional_2_region.shx": {
-      "checksum": "5edfb082d9cbca60d5dd19126b0ccac3"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_RM_2_region.dbf": {
-      "checksum": "df7ef29913a9d20e46a412af52945f45"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_RM_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_RM_2_region.shp": {
-      "checksum": "715b8c1f73af71c7568ce8d3ba58845c"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_RM_2_region.shx": {
-      "checksum": "d03bc7c05dc32be027b93f87d17ce08e"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_UDH_2_region.dbf": {
-      "checksum": "04afe12a2ceb60af94d1918a2240b81d"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_UDH_2_region.prj": {
-      "checksum": "e729936bf5360b37a15365fc295a1901"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_UDH_2_region.shp": {
-      "checksum": "d3e6a8ed7b1148d02d902cab11d92121"
-    },
-    "data-raw/atlas_data/dados_vitoria/SH RM_Vitoria/RM_Vitoria_UDH_2_region.shx": {
-      "checksum": "44a25225285fd6a8cb066b5e5086e940"
-    },
-    "data-raw/atlas_dictionary.zip": {
-      "checksum": "567066c0b6eb4e4f6b08b70a5fc59af1"
-    },
-    "data-raw/dictionary_atlas.xlsx": {
-      "checksum": "1ac805d3343c7a31c1ecd68eb5210ca4"
-    },
-    "data-raw/dictionary_census.xlsx": {
-      "checksum": "7f37adf31a7f0ef60b319426e7dfe5d6"
-    },
-    "data-raw/dictionary_pnad.xlsx": {
-      "checksum": "8d379457becb36151c754581acc12ead"
-    },
-    "data-raw/process_data.R": {
-      "checksum": "c09d45957acc0522701a4cfcd911f637"
-    },
-    "data-raw/process_rms.R": {
-      "checksum": "66a220ac8092726a3d27ee5e827e93e7"
-    },
-    "data-raw/shapes.R": {
-      "checksum": "a1de4edf73ffca04870fc272b7cc9574"
+      "checksum": "d56042f32bbdad422fdbcf003d421793"
     },
     "data/atlas_brasil.rds": {
-      "checksum": "2e8c25e5ffd630cbe0d38193a5f117b6"
+      "checksum": "d473332fa002211acea17b1327b3ee52"
     },
     "data/atlas_region.rds": {
-      "checksum": "72fa12a099610eba84a2eec6bf5af98d"
+      "checksum": "1225f02a9e5c0276d92574878add77c9"
     },
     "data/dict_rm.csv": {
-      "checksum": "7812012c668d7cec092f8b00d3455be5"
+      "checksum": "9cf9285dda4ee686ea32ee6df9cb7d93"
     },
     "data/dictionary.csv": {
-      "checksum": "acc42655a45064976f3be106d7ceda67"
+      "checksum": "05e55cebe22dc075031edd77d6dd6ef4"
     },
     "data/id_metro_regions.csv": {
       "checksum": "69e442713d7bd8e2f977811941e8ff1d"
     },
     "data/rmdata.csv": {
-      "checksum": "f7e84a549d1b68e7a4b930d6d1a08581"
+      "checksum": "20c346293af09fb0683dbbefd79e046c"
     },
     "data/shape_centroid_capitals.csv": {
       "checksum": "0127340b0d07059b85130a510f1dd347"
@@ -5347,32 +4173,23 @@
     "data/shape_cities_metro.rds": {
       "checksum": "e6e27d180246fcb3e06b14fae4ed7964"
     },
-    "gomap.js": {
-      "checksum": "e308886cc5d42cda40911c93249ec53c"
-    },
-    "LICENSE": {
-      "checksum": "db753e83955f91a21f34b97c3d022a63"
-    },
     "R/_setup.R": {
-      "checksum": "b7b44c9f3503f01632b01ca394a760c3"
+      "checksum": "5b91417fd18542b940423c2aa1d41719"
     },
     "R/map_fun.R": {
-      "checksum": "6f4ddb5dc5cb6c7108df2a4435e1e787"
+      "checksum": "b59072d2bd5e68464d2615ddb0e73c75"
     },
     "R/plot_fun.R": {
-      "checksum": "b075b75e404a913429b40e49fbbeaf5b"
+      "checksum": "f31d6f522959c0a927107386e02fb43c"
     },
     "R/utils.R": {
-      "checksum": "424f94c3fa11551a99a4c279d65d6f6b"
-    },
-    "README.md": {
-      "checksum": "b9fdde40516ac2c198378cb5c0ea40d0"
-    },
-    "renv.lock": {
-      "checksum": "ff973bcfa2599b0f6176d73383835b54"
+      "checksum": "477a46ea295369ee9c4b176c348a3eb5"
     },
     "styles.css": {
-      "checksum": "0acdaba78ce6ace578474859904046fa"
+      "checksum": "05aabd16f70cfeef734233b1faa99062"
+    },
+    "www/ekio-badge-developed-by.svg": {
+      "checksum": "0168943dab4074dead73a75942cd27fb"
     }
   },
   "users": null
