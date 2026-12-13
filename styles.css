@@ -121,3 +121,9 @@ div.outer {
 input[type="number"] {
   max-width: 80%;
 }
+
+/* ---- Download table ------------------------------------------------ */
+/* DataTables paints frozen columns white */
+#dwn_table table.dataTable tr > .dtfc-fixed-left {
+  background-color: var(--ekio-card);
+}
