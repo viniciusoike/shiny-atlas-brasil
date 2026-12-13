@@ -114,7 +114,7 @@ test_that("the map ignores an invalid number of groups", {
   }
 
   expect_match(draw_map(5), "leaflet")
-  # A silent error keeps the previous map on screen
-  expect_error(draw_map(1), class = "shiny.silent.error")
-  expect_error(draw_map(99), class = "shiny.silent.error")
+  # A cancelled output keeps the previous map on screen
+  expect_error(draw_map(1), class = "shiny.output.cancel")
+  expect_error(draw_map(99), class = "shiny.output.cancel")
 })
