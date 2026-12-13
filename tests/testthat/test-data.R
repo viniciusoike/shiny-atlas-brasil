@@ -9,6 +9,48 @@ test_that("income is in January 2023 reais in every year and dataset", {
   expect_income_matches_hdi(subset(rmdata_full, year > 2010))
 })
 
+test_that("every income variable is in January 2023 reais", {
+  # Manaus in 2000, in August 2010 reais, as published in the Atlas workbook
+  published <- c(
+    rdpc = 487.67,
+    rdpct = 499.47,
+    rdpc1 = 53.05,
+    rdpc2 = 129.36,
+    rdpc3 = 220.81,
+    rdpc4 = 397.39,
+    rdpc5 = 1637.71,
+    rdpc10 = 2527.48,
+    rind = 38.18,
+    rmpob = 77.48,
+    rpob = 124.50,
+    renocup = 1237.63
+  )
+  manaus <- subset(rmdata_full, name_metro == "Manaus" & year == 2000)
+
+  expect_equal(
+    unlist(manaus[names(published)]),
+    published * ipca_2010_2023,
+    tolerance = 1e-5
+  )
+
+  # Baldim, in the Belo Horizonte metro region
+  published <- c(
+    corte1 = 92.72,
+    corte2 = 162.17,
+    corte3 = 244.79,
+    corte4 = 411.89,
+    corte9 = 576.65
+  )
+  udh <- sf::st_drop_geometry(app_env$atlas) |>
+    subset(code_udh == "1310500000001" & year == 2000)
+
+  expect_equal(
+    unlist(udh[names(published)]),
+    published * ipca_2010_2023,
+    tolerance = 1e-5
+  )
+})
+
 # Population by age ------------------------------------------------------
 
 test_that("age groups add up to the population of the same year", {
@@ -30,6 +72,18 @@ test_that("metro age groups reproduce the published dependence ratio", {
   ratio <- with(rmdata_full, 100 * (pop_young + pop_elder) / pop_adult)
 
   expect_lt(max(abs(ratio - rmdata_full$razdep)), 0.5)
+})
+
+test_that("the aging rate is the share of the population aged 65 or over", {
+  share <- with(rmdata_full, 100 * pop_elder / poptot)
+  description <- subset(app_env$dict_rm, variable == "t_env")$desc_var_en
+
+  expect_lt(max(abs(share - rmdata_full$t_env)), 0.3)
+  expect_match(description, "Share of the population aged 65 or over")
+  expect_equal(
+    subset(app_env$dict, variable == "t_env")$desc_var_en,
+    description
+  )
 })
 
 # Identifiers ------------------------------------------------------------

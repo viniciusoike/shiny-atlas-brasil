@@ -10,7 +10,7 @@ Demographic,mort1,Child mortality (1 year),Child mortality rate (1 year) per 100
 Demographic,mort5,Child mortality (5 years),Child mortality rate (5 years) per 1000.,2
 Demographic,pop,Population,Total population.,0
 Demographic,razdep,Dependence Ratio,Ratio between the sum of the elder (65 and over) and the young (14 and under) in relation to the adult population.,2
-Demographic,t_env,Aging Rate,Ratio between the elder (65 and over) and young (14 and under).,2
+Demographic,t_env,Aging Rate,Share of the population aged 65 or over in the total population.,2
 Demographic - Age group,pop_1,Population (0-19),Total population aged between 0 and 19 years,0
 Demographic - Age group,pop_2,Population (20-29),Total population aged between 20 and 29 years,0
 Demographic - Age group,pop_3,Population (30-39),Total population aged between 30 and 39 years,0

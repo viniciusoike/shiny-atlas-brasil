@@ -5,7 +5,7 @@ HDI,idhm_e,HDI (education),Education component of the Human Development Index,3
 HDI,idhm_r,HDI (income),Income component of the Human Development Index,3
 Demographic,espvida,Life Expectancy,Life expectancy at birth.,2
 Demographic,mort1,Child mortality (1 year),Child mortality rate (1 year) per 1000.,2
-Demographic,t_env,Aging Rate,Ratio between the elder (65 and over) and young (14 and under).,2
+Demographic,t_env,Aging Rate,Share of the population aged 65 or over in the total population.,2
 Demographic,razdep,Dependence Ratio,Ratio between the sum of the elder (65 and over) and the young (14 and under) in relation to the adult population.,2
 Education,anosest,Expected years of Study,Expected number of years of study at 18 years.,2
 Education,t_analf15m,Rate of illiteracy (15+),Share of the population 15 years or over who cannot read or write a simple note.,2
