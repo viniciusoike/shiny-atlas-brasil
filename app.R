@@ -1,6 +1,5 @@
 library(shiny)
 library(bslib)
-library(shinycssloaders)
 
 # EKIO brand theme ------------------------------------------------------------
 # Color source of truth: ekioplot/inst/ekio-palettes.yaml
@@ -44,7 +43,8 @@ ui <- page_navbar(
   theme = ekio_theme,
   header = tags$head(
     includeCSS("styles.css"),
-    includeScript("gomap.js")
+    useBusyIndicators(),
+    busyIndicatorOptions(spinner_color = ekio$blue_700)
   ),
 
   # Interactive Map -------------------------------------------------------------
@@ -64,54 +64,66 @@ ui <- page_navbar(
         bottom = "auto",
         width = 300,
         height = "auto",
-        h2("Atlas Brasil"),
-        selectInput(
-          "resolution",
-          "Level of Aggregation",
-          c("UDH", "Region"),
-          selected = "UDH"
+        tags$button(
+          "Filters",
+          type = "button",
+          class = "btn btn-primary btn-sm d-md-none",
+          `data-bs-toggle` = "collapse",
+          `data-bs-target` = "#controls-body",
+          `aria-controls` = "controls-body",
+          `aria-expanded` = "false"
         ),
-        selectInput(
-          "metro",
-          "Metro Region",
-          choices = NULL,
-          selected = "Baixada Santista"
-        ),
-        selectInput("year", "Year", choice_years, selected = 2010),
-        selectInput(
-          "category",
-          "Category",
-          unique(dict$category),
-          selected = "HDI"
-        ),
-        selectInput(
-          "variable",
-          "Variable",
-          choices = NULL,
-          selected = "HDI (overall)"
-        ),
-        selectInput(
-          "maptype",
-          "Type of Map",
-          names(choice_type),
-          selected = "Natural Breaks (Jenks)"
-        ),
-        numericInput(
-          "ngroup",
-          "Number of Groups",
-          5,
-          min = 3,
-          max = 10,
-          step = 1
-        ),
-        selectInput(
-          "palette",
-          "Palette",
-          names(choice_pal),
-          selected = "Blue-Orange"
-        ),
-        h5("Variable Description"),
-        htmlOutput("description")
+        div(
+          id = "controls-body",
+          class = "collapse d-md-block",
+          selectInput(
+            "resolution",
+            "Level of Aggregation",
+            c("UDH", "Region"),
+            selected = "UDH"
+          ),
+          selectInput(
+            "metro",
+            "Metro Region",
+            choices = NULL,
+            selected = "Baixada Santista"
+          ),
+          selectInput("year", "Year", choice_years, selected = 2010),
+          selectInput(
+            "category",
+            "Category",
+            unique(dict$category),
+            selected = "HDI"
+          ),
+          selectInput(
+            "variable",
+            "Variable",
+            choices = NULL,
+            selected = "HDI (overall)"
+          ),
+          selectInput(
+            "maptype",
+            "Type of Map",
+            names(choice_type),
+            selected = "Natural Breaks (Jenks)"
+          ),
+          numericInput(
+            "ngroup",
+            "Number of Groups",
+            5,
+            min = 3,
+            max = 10,
+            step = 1
+          ),
+          selectInput(
+            "palette",
+            "Palette",
+            names(choice_pal),
+            selected = "Blue"
+          ),
+          h5("Variable Description"),
+          htmlOutput("description")
+        )
       )
     )
   ),
@@ -150,10 +162,7 @@ ui <- page_navbar(
       card(
         full_screen = TRUE,
         card_body(
-          withSpinner(
-            plotlyOutput("plot", height = "700px", width = "100%"),
-            color = ekio$blue_700
-          )
+          plotlyOutput("plot", height = "700px", width = "100%")
         )
       )
     )
@@ -187,7 +196,6 @@ ui <- page_navbar(
         full_screen = TRUE,
         card_header("Data Preview"),
         card_body(
-          p(class = "text-muted small", "Preview shows the first 1,000 rows."),
           DT::dataTableOutput("dwn_table", width = "100%")
         )
       )
@@ -353,7 +361,9 @@ server <- function(input, output, session) {
   })
 
   output$map <- renderTmap({
-    req(input$year, input$maptype, input$palette, input$ngroup)
+    req(input$year, input$maptype, input$palette)
+    # Keep the current map while the number of groups is being typed
+    req(isTRUE(input$ngroup >= 3 && input$ngroup <= 10), cancelOutput = TRUE)
     map_atlas(
       metro = city(),
       year_sel = input$year,
@@ -406,8 +416,10 @@ server <- function(input, output, session) {
     )
   })
 
+  preview_rows <- 1000
+
   preview <- reactive({
-    head(sf::st_drop_geometry(data()), 1000)
+    head(sf::st_drop_geometry(data()), preview_rows)
   })
 
   # The metro region data has no geometry
@@ -416,9 +428,11 @@ server <- function(input, output, session) {
   })
 
   output$dwn_table <- DT::renderDataTable({
+    is_cut <- nrow(data()) > preview_rows
+
     DT::datatable(
       preview(),
-      caption = "Preview includes only the first 1,000 rows.",
+      caption = if (is_cut) "First 1,000 rows",
       extensions = "FixedColumns",
       options = list(scrollX = TRUE, fixedColumns = TRUE, pageLength = 5)
     )

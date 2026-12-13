@@ -75,6 +75,10 @@ div.outer {
   border-radius: 4px;
   padding: 16px 20px 20px 20px;
   cursor: move;
+  /* Above the leaflet controls and legend, which use up to 1000 */
+  z-index: 1001;
+  max-height: calc((100vh - 88px) / 0.9);
+  overflow-y: auto;
   opacity: 0.94;
   zoom: 0.9;
   transition: opacity 500ms 1s;
@@ -84,28 +88,28 @@ div.outer {
   opacity: 1;
   transition-delay: 0;
 }
-#controls h2 {
-  margin-top: 0;
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--ekio-blue-700);
-  border-bottom: 1px solid var(--ekio-gray-300);
-  padding-bottom: 8px;
-  margin-bottom: 12px;
-}
 
-/* ---- Citation ----------------------------------------------------- */
-#cite {
-  position: absolute;
-  bottom: 10px;
-  left: 10px;
-  font-size: 12px;
-  color: var(--ekio-gray-700);
+/* On phones the panel shrinks to a button that opens the controls */
+@media (max-width: 767.98px) {
+  #controls {
+    width: auto !important;
+    max-width: 300px;
+    padding: 8px;
+    border-left: 0;
+  }
+  #controls-body {
+    padding: 12px 8px 0;
+  }
 }
 
 /* ---- Map background ----------------------------------------------- */
 .leaflet-container {
   background-color: var(--ekio-white) !important;
+}
+
+/* Shiny hides widgets while they redraw; keep the previous map, faded */
+#map.recalculating > * {
+  visibility: visible;
 }
 
 /* ---- Map typography ----------------------------------------------- */

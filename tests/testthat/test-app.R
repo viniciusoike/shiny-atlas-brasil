@@ -90,3 +90,31 @@ test_that("metro regions have no geometry, so they always download as CSV", {
 
   expect_match(file, "\\.csv$")
 })
+
+test_that("the preview only mentions a row limit when it cuts the data", {
+  note <- "First 1,000 rows"
+
+  expect_no_match(read_output("dwn_table"), note)
+  expect_match(read_output("dwn_table", dwn_geo = "UDH"), note)
+})
+
+# Map controls -----------------------------------------------------------
+
+test_that("the map ignores an invalid number of groups", {
+  draw_map <- function(ngroup) {
+    read_output(
+      "map",
+      metro = "RM de Caetés",
+      variable = "HDI (overall)",
+      year = 2010,
+      maptype = "Natural Breaks (Jenks)",
+      palette = "Blue",
+      ngroup = ngroup
+    )
+  }
+
+  expect_match(draw_map(5), "leaflet")
+  # A silent error keeps the previous map on screen
+  expect_error(draw_map(1), class = "shiny.silent.error")
+  expect_error(draw_map(99), class = "shiny.silent.error")
+})

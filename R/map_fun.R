@@ -76,7 +76,7 @@ map_atlas <- function(
   metro = "RM Porto Alegre",
   year_sel = 2010,
   geo = "UDH",
-  pal = "Blue-Orange",
+  pal = "Blue",
   type = "Natural Breaks (Jenks)",
   var_sel = "HDI (overall)",
   n = 5
@@ -112,7 +112,10 @@ map_atlas <- function(
         style = choice_type[[type]],
         n = n
       ),
-      fill.legend = tm_legend(title = var_sel),
+      fill.legend = tm_legend(
+        title = var_sel,
+        position = tm_pos_in("right", "top")
+      ),
       fill_alpha = 0.7,
       col = ekio$gray_300,
       lwd = 0.8,
