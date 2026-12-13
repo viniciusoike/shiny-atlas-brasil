@@ -1,25 +1,16 @@
-#' Is the app running on a deployment server?
-#'
-#' shinyapps.io and Posit Connect both set `R_CONFIG_ACTIVE`; Shiny Server sets
-#' `SHINY_SERVER_VERSION`. None of them are set by `shiny::runApp()` locally.
-is_deployed <- function() {
-  Sys.getenv("R_CONFIG_ACTIVE") %in%
-    c("shinyapps", "rsconnect") ||
-    nzchar(Sys.getenv("SHINY_SERVER_VERSION"))
-}
-
 #' Carto API key for the current environment
 #'
-#' Deployments read `CARTO_BASEMAP_SHINY`, local sessions read
-#' `CARTO_BASEMAP_INTERNAL_KEY`. The two never substitute for each other, so a
-#' deploy that is missing its secret does not fall back to the internal key.
+#' `CARTO_BASEMAP_SHINY` only works on the URL of the deployed app, so a local
+#' session needs `CARTO_BASEMAP_INTERNAL_KEY`. Deployments never define the
+#' internal key, which makes it safe to look for it first.
 carto_key <- function() {
-  var <- if (is_deployed()) {
-    "CARTO_BASEMAP_SHINY"
-  } else {
-    "CARTO_BASEMAP_INTERNAL_KEY"
+  internal_key <- Sys.getenv("CARTO_BASEMAP_INTERNAL_KEY")
+
+  if (nzchar(internal_key)) {
+    return(internal_key)
   }
-  Sys.getenv(var)
+
+  return(Sys.getenv("CARTO_BASEMAP_SHINY"))
 }
 
 #' Pick the basemap tile server
