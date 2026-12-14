@@ -29,7 +29,7 @@ about_data2 <-
   "The map covers 25 metropolitan regions and 11,991 Human Development Units (UDHs), with
 Atlas Brasil data for 2000 and 2010. The ranking tab combines these Census years with
 metropolitan-region PNADC estimates from 2012 through 2024. The bundled data and app were
-last updated on December 13, 2026."
+last updated on December 14, 2026."
 
 about_app2 <-
   "The interactive map displays both regions and UDHs (human development units) for the

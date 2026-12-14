@@ -94,6 +94,18 @@ test_that("Inhumas (GO) belongs to the Goiânia metro region", {
   expect_equal(unique(inhumas$name_metro), "RM Goiânia")
 })
 
+test_that("metro outlines cover every municipality on the map", {
+  municipalities <- function(dat) {
+    dat <- subset(dat, !is.na(code_muni))
+    unique(paste(dat$name_metro, dat$code_muni))
+  }
+
+  expect_equal(
+    setdiff(municipalities(app_env$atlas), municipalities(app_env$cities)),
+    character(0)
+  )
+})
+
 test_that("each metro region has a single Atlas code", {
   codes <- unique(
     sf::st_drop_geometry(app_env$atlas)[c("name_metro", "code_metro")]

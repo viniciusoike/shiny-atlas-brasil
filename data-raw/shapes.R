@@ -20,6 +20,16 @@ id_metro <- id_metro |>
     )
   )
 
+# The geobr list is from 2018 and lacks two cities that the Atlas includes
+id_metro <- id_metro |>
+  bind_rows(
+    tribble(
+      ~code_muni, ~name_muni, ~code_state, ~name_metro,
+      5210000, "Inhumas", "52", "RM Goiânia",
+      2207793, "Pau D'Arco Do Piauí", "22", "RIDE - Teresina"
+    )
+  )
+
 # Import IBGE shape files for all cities in Brazil
 cities_shapes <- read_municipality(code_muni = "all", year = 2020, simplified = FALSE)
 # Filter only cities that are part of some metro region and clean geometries
@@ -65,6 +75,6 @@ cities_metro <- dplyr::select(cities_metro, code_muni, name_metro)
 cities_metro <- sf::st_make_valid(cities_metro)
 
 # Export all shapes
-readr::write_rds(cities_metro, here::here("data/shape_cities_metro.rds"))
+readr::write_rds(cities_metro, here::here("data/shape_cities_metro.rds"), compress = "gz")
 readr::write_csv(capital_metro, here::here("data/shape_centroid_capitals.csv"))
 readr::write_csv(id_metro, here::here("data/id_metro_regions.csv"))

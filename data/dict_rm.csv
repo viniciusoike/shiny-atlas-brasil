@@ -14,9 +14,9 @@ Education,t_analf25m,Rate of illiteracy (25+),Share of the population 25 years o
 Education,t_fund25m,Share Primary Education (25+),Share of the population 25 years or over who completed Primary Education (elementary school),2
 Education,t_med25m,Share Secondary Education (25+),Share of the population 25 years or over who completed Secondary Education (high school),2
 Education,t_super25m,Share Tertiary Education (25+),Share of the population 25 years or over who completed Tertiary Education (college),2
-Education,t_flfund,Enrollment Rate (Primary),Share of population aged 6-14 enrolled in primary school,2
-Education,t_flmed,Enrollment Rate (Sec.),Share of population aged 15-17 enrolled in secondary school,2
-Education,t_flsuper,Enrollment Rate (Tertiary),Share of population aged 18-24 enrolled in tertiary school,2
+Education,t_flfund,Net Enrollment Rate (Primary),Share of population aged 6-14 enrolled in primary school,2
+Education,t_flmed,Net Enrollment Rate (Sec.),Share of population aged 15-17 enrolled in secondary school,2
+Education,t_flsuper,Net Enrollment Rate (Tertiary),Share of population aged 18-24 enrolled in tertiary school,2
 Income,rdpc,Avg. HIPC,Average Household Income per capita (HIPC),0
 Income,rdpct,Avg. HIPC (excl. zero income),Average Household Income per capita (HIPC) excluding zero income households.,0
 Income,renocup,Work Income Avg.,Average income received by workers,0

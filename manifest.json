@@ -4147,7 +4147,7 @@
   },
   "files": {
     "app.R": {
-      "checksum": "d56042f32bbdad422fdbcf003d421793"
+      "checksum": "c766b9223c1000fc1187cb2e053e0622"
     },
     "data/atlas_brasil.rds": {
       "checksum": "d473332fa002211acea17b1327b3ee52"
@@ -4156,13 +4156,13 @@
       "checksum": "1225f02a9e5c0276d92574878add77c9"
     },
     "data/dict_rm.csv": {
-      "checksum": "9cf9285dda4ee686ea32ee6df9cb7d93"
+      "checksum": "7388103c417170167efb5eab36f232fe"
     },
     "data/dictionary.csv": {
       "checksum": "05e55cebe22dc075031edd77d6dd6ef4"
     },
     "data/id_metro_regions.csv": {
-      "checksum": "69e442713d7bd8e2f977811941e8ff1d"
+      "checksum": "c31efc5e8bc62c21b9236e84be84bae3"
     },
     "data/rmdata.csv": {
       "checksum": "20c346293af09fb0683dbbefd79e046c"
@@ -4171,22 +4171,22 @@
       "checksum": "0127340b0d07059b85130a510f1dd347"
     },
     "data/shape_cities_metro.rds": {
-      "checksum": "e6e27d180246fcb3e06b14fae4ed7964"
+      "checksum": "2d0361b2102e6f5ece9df5190bd71eb4"
     },
     "R/_setup.R": {
-      "checksum": "5b91417fd18542b940423c2aa1d41719"
+      "checksum": "78c284c217d6143dc95eecc2bde9d805"
     },
     "R/map_fun.R": {
       "checksum": "b59072d2bd5e68464d2615ddb0e73c75"
     },
     "R/plot_fun.R": {
-      "checksum": "f31d6f522959c0a927107386e02fb43c"
+      "checksum": "a11148bc6ff148d61dc57b12ef879aeb"
     },
     "R/utils.R": {
-      "checksum": "477a46ea295369ee9c4b176c348a3eb5"
+      "checksum": "6f93820f424a37e3e4c21ce773f63619"
     },
     "styles.css": {
-      "checksum": "05aabd16f70cfeef734233b1faa99062"
+      "checksum": "43523e2ded76b7ee8ea37c814ec8a388"
     },
     "www/ekio-badge-developed-by.svg": {
       "checksum": "0168943dab4074dead73a75942cd27fb"

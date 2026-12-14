@@ -50,7 +50,7 @@ test_that("every variable offered in the ranking can be drawn", {
 test_that("the ranking describes variables that only exist for metro regions", {
   description <- read_output(
     "desc_plot",
-    var_plot = "Enrollment Rate (Primary)"
+    var_plot = "Net Enrollment Rate (Primary)"
   )
 
   expect_match(description$html, "aged 6-14 enrolled in primary school")
