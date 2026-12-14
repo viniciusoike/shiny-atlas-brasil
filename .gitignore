@@ -5,6 +5,7 @@
 .DS_Store
 .posit/
 .playwright-mcp/
+Rplots.pdf
 
 data-raw/atlas_data/
 data-raw/atlas_dictionary/

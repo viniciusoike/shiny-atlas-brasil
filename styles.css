@@ -15,6 +15,7 @@
   --ekio-gray-200: #ced0d4;
   --ekio-white: #ffffff;
   --ekio-offwhite: #fbfbf6;
+  --ekio-card: #fffffc;
   --ekio-cream: #efe8dc;
 }
 
@@ -70,7 +71,7 @@ div.outer {
 /* The panel sits over a light basemap, so it stays near-opaque: a
    translucent panel on Positron drops label contrast below AA */
 #controls {
-  background-color: var(--ekio-white);
+  background-color: var(--ekio-card);
   border-left: 3px solid var(--ekio-blue-500);
   border-radius: 4px;
   padding: 16px 20px 20px 20px;
@@ -105,7 +106,7 @@ div.outer {
 
 /* ---- Map background ----------------------------------------------- */
 .leaflet-container {
-  background-color: var(--ekio-white) !important;
+  background-color: var(--ekio-card) !important;
 }
 
 /* ---- Map typography ----------------------------------------------- */
@@ -119,4 +120,10 @@ div.outer {
 /* ---- Numeric input width ------------------------------------------ */
 input[type="number"] {
   max-width: 80%;
+}
+
+/* ---- Download table ------------------------------------------------ */
+/* DataTables paints frozen columns white */
+#dwn_table table.dataTable tr > .dtfc-fixed-left {
+  background-color: var(--ekio-card);
 }
