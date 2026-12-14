@@ -42,8 +42,8 @@ Access the app at: **https://viniciusoike-shiny-atlas-brasil.share.connect.posit
 ├── data/              # Cleaned data (rds + csv)
 ├── data-raw/          # Raw Atlas Brasil files + cleaning scripts
 ├── tests/             # Data and app tests: Rscript tests/testthat.R
-├── styles.css         # Custom CSS
-└── gomap.js           # JavaScript for map interaction
+├── www/               # Images
+└── styles.css         # Custom CSS
 ```
 
 Raw data is downloaded from the [Atlas Brasil library](http://www.atlasbrasil.org.br/acervo/biblioteca) and cleaned in `data-raw/`. Spatial objects are stored as `.rds` files; translated variable dictionaries (`dictionary_*.xlsx`) are also included there.
